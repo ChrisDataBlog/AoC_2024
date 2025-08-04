@@ -1,0 +1,630 @@
+<?xml version="1.0"?>
+<AlteryxDocument yxmdVer="2023.2">
+  <Nodes>
+    <Node ToolID="3">
+      <GuiSettings Plugin="AlteryxGuiToolkit.Questions.Tab.Tab">
+        <Position x="0" y="0" width="59" height="59" />
+      </GuiSettings>
+      <Properties>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+    </Node>
+    <Node ToolID="4">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.MacroInput.MacroInput">
+        <Position x="174" y="222" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <UseFileInput value="True" />
+          <Name>Input4</Name>
+          <Abbrev>i</Abbrev>
+          <ShowFieldMap value="True" />
+          <Optional value="False" />
+          <FileInput>
+            <Configuration>
+              <Passwords />
+              <File OutputFileName="" FileFormat="19" SearchSubDirs="False" RecordLimit="">C:\Users\cgoodman003\Downloads\AoC Challenge Starter Kit\Day6_start.yxdb</File>
+              <FormatSpecificOptions />
+            </Configuration>
+          </FileInput>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name>it_in</Name>
+          <AnnotationText>Input</AnnotationText>
+          <DefaultAnnotationText>Day6_start.yxdb</DefaultAnnotationText>
+          <Left value="True" />
+        </Annotation>
+        <Dependencies>
+          <Implicit />
+        </Dependencies>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="data" size="254000" source="File: C:\Users\cgoodman003\Downloads\AoC Challenge Starter Kit\2024_AoC_Input_Day_06.csv" type="V_WString" />
+            <Field name="row" source="File: C:\Users\cgoodman003\Downloads\AoC Challenge Starter Kit\Day6_start.yxdb" type="Int32" />
+            <Field name="column" source="File: C:\Users\cgoodman003\Downloads\AoC Challenge Starter Kit\Day6_start.yxdb" type="Int32" />
+            <Field name="dir" size="1073741823" source="Formula: &quot;U&quot;" type="V_WString" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxMacroInput" />
+    </Node>
+    <Node ToolID="6">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.TextInput.TextInput">
+        <Position x="246" y="282" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <NumRows value="4" />
+          <Fields>
+            <Field name="dir" />
+            <Field name="row" />
+            <Field name="column" />
+            <Field name="new_dir" />
+          </Fields>
+          <Data>
+            <r>
+              <c>U</c>
+              <c>-1</c>
+              <c>0</c>
+              <c>R</c>
+            </r>
+            <r>
+              <c>R</c>
+              <c>0</c>
+              <c>1</c>
+              <c>D</c>
+            </r>
+            <r>
+              <c>D</c>
+              <c>1</c>
+              <c>0</c>
+              <c>L</c>
+            </r>
+            <r>
+              <c>L</c>
+              <c>0</c>
+              <c>-1</c>
+              <c>U</c>
+            </r>
+          </Data>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="dir" size="1" source="TextInput:" type="String" />
+            <Field name="row" source="TextInput:" type="Int16" />
+            <Field name="column" source="TextInput:" type="Int16" />
+            <Field name="new_dir" size="1" source="TextInput:" type="String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxTextInput" />
+    </Node>
+    <Node ToolID="7">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AppendFields.AppendFields">
+        <Position x="342" y="234" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <CartesianMode>Allow</CartesianMode>
+          <SelectConfiguration>
+            <Configuration outputConnection="Output">
+              <OrderChanged value="False" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="Source_dir" selected="True" rename="Source_dir" input="Source_" />
+                <SelectField field="Source_row" selected="True" rename="Source_row" input="Source_" />
+                <SelectField field="Source_column" selected="True" rename="Source_column" input="Source_" />
+                <SelectField field="*Unknown" selected="True" />
+              </SelectFields>
+            </Configuration>
+          </SelectConfiguration>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="data" size="254000" source="File: C:\Users\cgoodman003\Downloads\AoC Challenge Starter Kit\2024_AoC_Input_Day_06.csv" type="V_WString" />
+            <Field name="row" source="File: C:\Users\cgoodman003\Downloads\AoC Challenge Starter Kit\Day6_start.yxdb" type="Int32" />
+            <Field name="column" source="File: C:\Users\cgoodman003\Downloads\AoC Challenge Starter Kit\Day6_start.yxdb" type="Int32" />
+            <Field name="dir" size="1073741823" source="Formula: &quot;U&quot;" type="V_WString" />
+            <Field name="Source_dir" size="1" source="TextInput:" type="String" />
+            <Field name="Source_row" source="TextInput:" type="Int16" />
+            <Field name="Source_column" source="TextInput:" type="Int16" />
+            <Field name="new_dir" size="1" source="TextInput:" type="String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxAppendFields" />
+    </Node>
+    <Node ToolID="8">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+        <Position x="438" y="234" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Expression>[dir] = [Source_dir]</Expression>
+          <Mode>Custom</Mode>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>[dir] = [Source_dir]</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="True">
+          <RecordInfo>
+            <Field name="data" size="254000" source="File: C:\Users\cgoodman003\Downloads\AoC Challenge Starter Kit\2024_AoC_Input_Day_06.csv" type="V_WString" />
+            <Field name="row" source="File: C:\Users\cgoodman003\Downloads\AoC Challenge Starter Kit\Day6_start.yxdb" type="Int32" />
+            <Field name="column" source="File: C:\Users\cgoodman003\Downloads\AoC Challenge Starter Kit\Day6_start.yxdb" type="Int32" />
+            <Field name="dir" size="1073741823" source="Formula: &quot;U&quot;" type="V_WString" />
+            <Field name="Source_dir" size="1" source="TextInput:" type="String" />
+            <Field name="Source_row" source="TextInput:" type="Int16" />
+            <Field name="Source_column" source="TextInput:" type="Int16" />
+            <Field name="new_dir" size="1" source="TextInput:" type="String" />
+          </RecordInfo>
+        </MetaInfo>
+        <MetaInfo connection="False">
+          <RecordInfo>
+            <Field name="data" size="254000" source="File: C:\Users\cgoodman003\Downloads\AoC Challenge Starter Kit\2024_AoC_Input_Day_06.csv" type="V_WString" />
+            <Field name="row" source="File: C:\Users\cgoodman003\Downloads\AoC Challenge Starter Kit\Day6_start.yxdb" type="Int32" />
+            <Field name="column" source="File: C:\Users\cgoodman003\Downloads\AoC Challenge Starter Kit\Day6_start.yxdb" type="Int32" />
+            <Field name="dir" size="1073741823" source="Formula: &quot;U&quot;" type="V_WString" />
+            <Field name="Source_dir" size="1" source="TextInput:" type="String" />
+            <Field name="Source_row" source="TextInput:" type="Int16" />
+            <Field name="Source_column" source="TextInput:" type="Int16" />
+            <Field name="new_dir" size="1" source="TextInput:" type="String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+    </Node>
+    <Node ToolID="9">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="546" y="222" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="[row]+[Source_row]" field="new_row" size="8" type="Int64" />
+            <FormulaField expression="[column]+[Source_column]" field="new_column" size="8" type="Int64" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText><![CDATA[new_row = [row]+[Source_row]
+new_column = [column]+[Source_column]
+]]></DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="data" size="254000" source="File: C:\Users\cgoodman003\Downloads\AoC Challenge Starter Kit\2024_AoC_Input_Day_06.csv" type="V_WString" />
+            <Field name="row" source="File: C:\Users\cgoodman003\Downloads\AoC Challenge Starter Kit\Day6_start.yxdb" type="Int32" />
+            <Field name="column" source="File: C:\Users\cgoodman003\Downloads\AoC Challenge Starter Kit\Day6_start.yxdb" type="Int32" />
+            <Field name="dir" size="1073741823" source="Formula: &quot;U&quot;" type="V_WString" />
+            <Field name="Source_dir" size="1" source="TextInput:" type="String" />
+            <Field name="Source_row" source="TextInput:" type="Int16" />
+            <Field name="Source_column" source="TextInput:" type="Int16" />
+            <Field name="new_dir" size="1" source="TextInput:" type="String" />
+            <Field name="new_row" source="Formula: [row]+[Source_row]" type="Int64" />
+            <Field name="new_column" source="Formula: [column]+[Source_column]" type="Int64" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="10">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Join.Join">
+        <Position x="666" y="234" />
+      </GuiSettings>
+      <Properties>
+        <Configuration joinByRecordPos="False">
+          <JoinInfo connection="Left">
+            <Field field="new_row" />
+            <Field field="new_column" />
+          </JoinInfo>
+          <JoinInfo connection="Right">
+            <Field field="row" />
+            <Field field="column" />
+          </JoinInfo>
+          <SelectConfiguration>
+            <Configuration outputConnection="Join">
+              <OrderChanged value="False" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="Right_data" selected="True" rename="Right_data" input="Right_" />
+                <SelectField field="Right_row" selected="True" rename="Right_row" input="Right_" />
+                <SelectField field="Right_column" selected="True" rename="Right_column" input="Right_" />
+                <SelectField field="*Unknown" selected="True" />
+              </SelectFields>
+            </Configuration>
+          </SelectConfiguration>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Left">
+          <RecordInfo>
+            <Field name="data" size="254000" source="File: C:\Users\cgoodman003\Downloads\AoC Challenge Starter Kit\2024_AoC_Input_Day_06.csv" type="V_WString" />
+            <Field name="row" source="File: C:\Users\cgoodman003\Downloads\AoC Challenge Starter Kit\Day6_start.yxdb" type="Int32" />
+            <Field name="column" source="File: C:\Users\cgoodman003\Downloads\AoC Challenge Starter Kit\Day6_start.yxdb" type="Int32" />
+            <Field name="dir" size="1073741823" source="Formula: &quot;U&quot;" type="V_WString" />
+            <Field name="Source_dir" size="1" source="TextInput:" type="String" />
+            <Field name="Source_row" source="TextInput:" type="Int16" />
+            <Field name="Source_column" source="TextInput:" type="Int16" />
+            <Field name="new_dir" size="1" source="TextInput:" type="String" />
+            <Field name="new_row" source="Formula: [row]+[Source_row]" type="Int64" />
+            <Field name="new_column" source="Formula: [column]+[Source_column]" type="Int64" />
+          </RecordInfo>
+          <SortInfo noProgress="True">
+            <Field field="new_row" />
+            <Field field="new_column" />
+          </SortInfo>
+        </MetaInfo>
+        <MetaInfo connection="Join">
+          <RecordInfo>
+            <Field name="data" size="254000" source="File: C:\Users\cgoodman003\Downloads\AoC Challenge Starter Kit\2024_AoC_Input_Day_06.csv" type="V_WString" />
+            <Field name="row" source="File: C:\Users\cgoodman003\Downloads\AoC Challenge Starter Kit\Day6_start.yxdb" type="Int32" />
+            <Field name="column" source="File: C:\Users\cgoodman003\Downloads\AoC Challenge Starter Kit\Day6_start.yxdb" type="Int32" />
+            <Field name="dir" size="1073741823" source="Formula: &quot;U&quot;" type="V_WString" />
+            <Field name="Source_dir" size="1" source="TextInput:" type="String" />
+            <Field name="Source_row" source="TextInput:" type="Int16" />
+            <Field name="Source_column" source="TextInput:" type="Int16" />
+            <Field name="new_dir" size="1" source="TextInput:" type="String" />
+            <Field name="new_row" source="Formula: [row]+[Source_row]" type="Int64" />
+            <Field name="new_column" source="Formula: [column]+[Source_column]" type="Int64" />
+            <Field name="Right_data" size="254000" source="(Multiple Sources)" type="V_WString" />
+            <Field name="Right_row" source="File: C:\Users\cgoodman003\Downloads\AoC Challenge Starter Kit\day6_map.yxdb" type="Int32" />
+            <Field name="Right_column" source="File: C:\Users\cgoodman003\Downloads\AoC Challenge Starter Kit\day6_map.yxdb" type="Int32" />
+          </RecordInfo>
+          <SortInfo>
+            <Field field="new_row" order="" />
+            <Field field="new_column" order="" />
+          </SortInfo>
+        </MetaInfo>
+        <MetaInfo connection="Right">
+          <RecordInfo>
+            <Field name="data" size="254000" source="(Multiple Sources)" type="V_WString" />
+            <Field name="row" source="File: C:\Users\cgoodman003\Downloads\AoC Challenge Starter Kit\day6_map.yxdb" type="Int32" />
+            <Field name="column" source="File: C:\Users\cgoodman003\Downloads\AoC Challenge Starter Kit\day6_map.yxdb" type="Int32" />
+          </RecordInfo>
+          <SortInfo noProgress="True">
+            <Field field="row" />
+            <Field field="column" />
+          </SortInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxJoin" />
+    </Node>
+    <Node ToolID="11">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="774" y="234" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="if [Right_data] = &quot;#&quot; THEN [new_dir] ELSE [dir] eNDIF" field="dir" size="1073741823" type="V_WString" />
+            <FormulaField expression="if [Right_data] = &quot;#&quot; THEN [row] ELSE [new_row] eNDIF" field="row" size="4" type="Int32" />
+            <FormulaField expression="if [Right_data] = &quot;#&quot; THEN [column] ELSE [new_column] eNDIF" field="column" size="4" type="Int32" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>dir = if [Right_data] = "#" THEN [new_dir] ELSE [dir] eNDIF
+row = if [Right_data...</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="data" size="254000" source="File: C:\Users\cgoodman003\Downloads\AoC Challenge Starter Kit\2024_AoC_Input_Day_06.csv" type="V_WString" />
+            <Field name="row" source="Formula: if [Right_data] = &quot;#&quot; THEN [row] ELSE [new_row] eNDIF" type="Int32" />
+            <Field name="column" source="Formula: if [Right_data] = &quot;#&quot; THEN [column] ELSE [new_column] eNDIF" type="Int32" />
+            <Field name="dir" size="1073741823" source="Formula: if [Right_data] = &quot;#&quot; THEN [new_dir] ELSE [dir] eNDIF" type="V_WString" />
+            <Field name="Source_dir" size="1" source="TextInput:" type="String" />
+            <Field name="Source_row" source="TextInput:" type="Int16" />
+            <Field name="Source_column" source="TextInput:" type="Int16" />
+            <Field name="new_dir" size="1" source="TextInput:" type="String" />
+            <Field name="new_row" source="Formula: [row]+[Source_row]" type="Int64" />
+            <Field name="new_column" source="Formula: [column]+[Source_column]" type="Int64" />
+            <Field name="Right_data" size="254000" source="(Multiple Sources)" type="V_WString" />
+            <Field name="Right_row" source="File: C:\Users\cgoodman003\Downloads\AoC Challenge Starter Kit\day6_map.yxdb" type="Int32" />
+            <Field name="Right_column" source="File: C:\Users\cgoodman003\Downloads\AoC Challenge Starter Kit\day6_map.yxdb" type="Int32" />
+          </RecordInfo>
+          <SortInfo>
+            <Field field="new_row" order="" />
+            <Field field="new_column" order="" />
+          </SortInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="12">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="870" y="234" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="data" selected="True" />
+            <SelectField field="row" selected="True" />
+            <SelectField field="column" selected="True" />
+            <SelectField field="dir" selected="True" />
+            <SelectField field="*Unknown" selected="False" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="data" size="254000" source="File: C:\Users\cgoodman003\Downloads\AoC Challenge Starter Kit\2024_AoC_Input_Day_06.csv" type="V_WString" />
+            <Field name="row" source="Formula: if [Right_data] = &quot;#&quot; THEN [row] ELSE [new_row] eNDIF" type="Int32" />
+            <Field name="column" source="Formula: if [Right_data] = &quot;#&quot; THEN [column] ELSE [new_column] eNDIF" type="Int32" />
+            <Field name="dir" size="1073741823" source="Formula: if [Right_data] = &quot;#&quot; THEN [new_dir] ELSE [dir] eNDIF" type="V_WString" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="14">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.MacroOutput.MacroOutput">
+        <Position x="174" y="126" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Name>it_out</Name>
+          <Abbrev>i</Abbrev>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>Output</AnnotationText>
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxMacroOutput" />
+    </Node>
+    <Node ToolID="15">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.MacroOutput.MacroOutput">
+        <Position x="990" y="234" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Name>Output15</Name>
+          <Abbrev />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>Output</AnnotationText>
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxMacroOutput" />
+    </Node>
+    <Node ToolID="16">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.MacroInput.MacroInput">
+        <Position x="186" y="342" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <UseFileInput value="True" />
+          <Name>Input16</Name>
+          <Abbrev />
+          <ShowFieldMap value="False" />
+          <Optional value="False" />
+          <FileInput>
+            <Configuration>
+              <Passwords />
+              <File OutputFileName="" FileFormat="19" SearchSubDirs="False" RecordLimit="">C:\Users\cgoodman003\Downloads\AoC Challenge Starter Kit\day6_map.yxdb</File>
+              <FormatSpecificOptions />
+            </Configuration>
+          </FileInput>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>Input</AnnotationText>
+          <DefaultAnnotationText>day6_map.yxdb</DefaultAnnotationText>
+          <Left value="True" />
+        </Annotation>
+        <Dependencies>
+          <Implicit />
+        </Dependencies>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="data" size="254000" source="(Multiple Sources)" type="V_WString" />
+            <Field name="row" source="File: C:\Users\cgoodman003\Downloads\AoC Challenge Starter Kit\day6_map.yxdb" type="Int32" />
+            <Field name="column" source="File: C:\Users\cgoodman003\Downloads\AoC Challenge Starter Kit\day6_map.yxdb" type="Int32" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxMacroInput" />
+    </Node>
+  </Nodes>
+  <Connections>
+    <Connection>
+      <Origin ToolID="4" Connection="Output" />
+      <Destination ToolID="7" Connection="Targets" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="6" Connection="Output" />
+      <Destination ToolID="7" Connection="Source" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="7" Connection="Output" />
+      <Destination ToolID="8" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="8" Connection="True" />
+      <Destination ToolID="9" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="9" Connection="Output" />
+      <Destination ToolID="10" Connection="Left" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="16" Connection="Output" />
+      <Destination ToolID="10" Connection="Right" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="10" Connection="Join" />
+      <Destination ToolID="11" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="11" Connection="Output" />
+      <Destination ToolID="12" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="12" Connection="Output" />
+      <Destination ToolID="14" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="12" Connection="Output" />
+      <Destination ToolID="15" Connection="Input" />
+    </Connection>
+  </Connections>
+  <Properties>
+    <Memory default="True" />
+    <GlobalRecordLimit value="0" />
+    <TempFiles default="True" />
+    <Annotation on="True" includeToolName="False" />
+    <ConvErrorLimit value="10" />
+    <ConvErrorLimit_Stop value="False" />
+    <CancelOnError value="False" />
+    <DisableBrowse value="False" />
+    <EnablePerformanceProfiling value="False" />
+    <PredictiveToolsCodePage value="1252" />
+    <DisableAllOutput value="False" />
+    <ShowAllMacroMessages value="False" />
+    <ShowConnectionStatusIsOn value="True" />
+    <ShowConnectionStatusOnlyWhenRunning value="True" />
+    <ZoomLevel value="0" />
+    <LayoutType>Horizontal</LayoutType>
+    <Constants>
+      <Constant>
+        <Namespace>Question</Namespace>
+        <Name>Macro Output (14)</Name>
+        <Value />
+        <IsNumeric value="False" />
+      </Constant>
+      <Constant>
+        <Namespace>Question</Namespace>
+        <Name>Macro Output (15)</Name>
+        <Value />
+        <IsNumeric value="False" />
+      </Constant>
+      <Constant>
+        <Namespace>Question</Namespace>
+        <Name>Macro Input (16)</Name>
+        <Value />
+        <IsNumeric value="False" />
+      </Constant>
+    </Constants>
+    <MetaInfo>
+      <NameIsFileName value="True" />
+      <Name>day6_it</Name>
+      <Description />
+      <RootToolName />
+      <ToolVersion />
+      <ToolInDb value="False" />
+      <CategoryName />
+      <SearchTags />
+      <Author />
+      <Company />
+      <Copyright />
+      <DescriptionLink actual="" displayed="" />
+      <Example>
+        <Description />
+        <File />
+      </Example>
+      <WorkflowId value="e21d5889-4533-4a04-bd43-aa3f0eaafd61" />
+      <Telemetry>
+        <PreviousWorkflowId value="a3099293-2a48-4119-92d4-085be7ab590e" />
+        <OriginWorkflowId value="a3099293-2a48-4119-92d4-085be7ab590e" />
+      </Telemetry>
+      <PlatformWorkflowId value="" />
+    </MetaInfo>
+    <Events>
+      <Enabled value="False" />
+    </Events>
+    <RuntimeProperties>
+      <Actions />
+      <Questions>
+        <Question>
+          <Type>Tab</Type>
+          <Description>Questions</Description>
+          <Name>Tab (3)</Name>
+          <ToolId value="3" />
+          <Questions>
+            <Question>
+              <Type>MacroInput</Type>
+              <Description>it_in</Description>
+              <Name>it_in</Name>
+              <ToolId value="4" />
+            </Question>
+            <Question>
+              <Type>MacroOutput</Type>
+              <Description>Macro Output (14)</Description>
+              <Name>Macro Output (14)</Name>
+              <ToolId value="14" />
+            </Question>
+            <Question>
+              <Type>MacroOutput</Type>
+              <Description>Macro Output (15)</Description>
+              <Name>Macro Output (15)</Name>
+              <ToolId value="15" />
+            </Question>
+            <Question>
+              <Type>MacroInput</Type>
+              <Description>Macro Input (16)</Description>
+              <Name>Macro Input (16)</Name>
+              <ToolId value="16" />
+            </Question>
+          </Questions>
+        </Question>
+      </Questions>
+      <ModuleType>Macro</ModuleType>
+      <MacroCustomHelp value="False" />
+      <MacroDynamicOutputFields value="False" />
+      <MacroImageStd value="39" />
+      <MacroInputs />
+      <MacroOutputs />
+      <IterativeMacro>
+        <Input>Input4</Input>
+        <Output>it_out</Output>
+        <IterationLimit value="10000" />
+        <LimitBehavior>Error</LimitBehavior>
+        <OutputMode>AllSame</OutputMode>
+      </IterativeMacro>
+      <Wiz_CustomHelp value="False" />
+      <Wiz_CustomGraphic value="False" />
+      <Wiz_ShowOutput value="True" />
+      <Wiz_OpenOutputTools>
+        <Tool ToolId="4" Selected="True" />
+        <Tool ToolId="16" Selected="True" />
+        <Tool ToolId="15" Selected="True" />
+        <Tool ToolId="14" Selected="True" />
+      </Wiz_OpenOutputTools>
+      <Wiz_OutputMessage />
+      <Wiz_NoOutputFilesMessage />
+      <Wiz_ChainRunWizard />
+    </RuntimeProperties>
+  </Properties>
+</AlteryxDocument>

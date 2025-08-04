@@ -1,0 +1,2775 @@
+<?xml version="1.0"?>
+<AlteryxDocument yxmdVer="2023.2">
+  <Nodes>
+    <Node ToolID="1">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.TextInput.TextInput">
+        <Position x="54" y="150" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <NumRows value="8" />
+          <Fields>
+            <Field name="data" />
+          </Fields>
+          <Data>
+            <r>
+              <c>89010123</c>
+            </r>
+            <r>
+              <c>78121874</c>
+            </r>
+            <r>
+              <c>87430965</c>
+            </r>
+            <r>
+              <c>96549874</c>
+            </r>
+            <r>
+              <c>45678903</c>
+            </r>
+            <r>
+              <c>32019012</c>
+            </r>
+            <r>
+              <c>01329801</c>
+            </r>
+            <r>
+              <c>10456732</c>
+            </r>
+          </Data>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>Example</AnnotationText>
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxTextInput" />
+    </Node>
+    <Node ToolID="2">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.TextInput.TextInput">
+        <Position x="54" y="54" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <NumRows value="2" />
+          <Fields>
+            <Field name="part1" />
+            <Field name="part2" />
+            <Field name="Field3" />
+          </Fields>
+          <Data>
+            <r>
+              <c>8512355589273</c>
+              <c />
+              <c>Too high</c>
+            </r>
+            <r>
+              <c>8512355589273</c>
+              <c />
+              <c />
+            </r>
+          </Data>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>wrong answers</AnnotationText>
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxTextInput" />
+    </Node>
+    <Node ToolID="3">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileInput.DbFileInput">
+        <Position x="54" y="234" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Passwords />
+          <File RecordLimit="" SearchSubDirs="False" FileFormat="0" OutputFileName="">2024_AoC_Input_Day_10.csv</File>
+          <FormatSpecificOptions>
+            <HeaderRow>True</HeaderRow>
+            <IgnoreErrors>False</IgnoreErrors>
+            <AllowShareWrite>False</AllowShareWrite>
+            <ImportLine>1</ImportLine>
+            <FieldLen>254000</FieldLen>
+            <SingleThreadRead>False</SingleThreadRead>
+            <IgnoreQuotes>DoubleQuotes</IgnoreQuotes>
+            <Delimeter>\n</Delimeter>
+            <QuoteRecordBreak>False</QuoteRecordBreak>
+            <CodePage>65001</CodePage>
+          </FormatSpecificOptions>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>2024_AoC_Input_Day_10.csv</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <Dependencies>
+          <Implicit />
+        </Dependencies>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="data" size="254000" source="File: C:\Users\cgoodman003\Downloads\AoC Challenge Starter Kit\2024_AoC_Input_Day_10.csv" type="V_WString" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileInput" />
+    </Node>
+    <Node ToolID="4">
+      <GuiSettings>
+        <Position x="366" y="186" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Value name="Radio Button (12)">False</Value>
+          <Value name="Radio Button (10)">True</Value>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <Dependencies>
+          <Implicit />
+        </Dependencies>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="data" size="254000" source="File: C:\Users\cgoodman003\Downloads\AoC Challenge Starter Kit\2024_AoC_Input_Day_10.csv" type="V_WString" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings Macro="..\Input Switch.yxmc" />
+    </Node>
+    <Node ToolID="79">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="210" y="114" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="Length([data])" field="length" size="1073741823" type="V_WString" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText><![CDATA[length = Length([data])
+]]></DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="80">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="234" y="306" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="Length([data])" field="length" size="1073741823" type="V_WString" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText><![CDATA[length = Length([data])
+]]></DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="128">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
+        <Position x="342" y="270" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <TempFile>C:\Users\CGOODM~1\AppData\Local\Temp\Engine_37156_fb11b4246ef64050bf6eea4de361023e_\Engine_35264_9f1868812d03448e940d54befe0692e7_.yxdb</TempFile>
+          <TempFileDataProfiling />
+          <Layout>
+            <View1>
+              <Hints>
+                <Table />
+              </Hints>
+            </View1>
+          </Layout>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
+    </Node>
+    <Node ToolID="130">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.RecordID.RecordID">
+        <Position x="462" y="186" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FieldName>RecordID</FieldName>
+          <StartValue>1</StartValue>
+          <FieldType>Int32</FieldType>
+          <FieldSize>6</FieldSize>
+          <Position>0</Position>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxRecordID" />
+    </Node>
+    <Node ToolID="133">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="558" y="186" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="length([data])" field="length" size="1" type="Byte" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText><![CDATA[length = length([data])
+]]></DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="134">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.RegEx.RegEx">
+        <Position x="654" y="186" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Field>data</Field>
+          <RegExExpression value="(.)" />
+          <CaseInsensitve value="True" />
+          <Method>ParseSimple</Method>
+          <Replace expression="">
+            <CopyUnmatched value="True" />
+          </Replace>
+          <ParseSimple>
+            <SplitToRows value="True" />
+          </ParseSimple>
+          <ParseComplex>
+            <Field field="RegExOut1" type="V_WString" size="254000" />
+          </ParseComplex>
+          <Match>
+            <Field>data_Matched</Field>
+            <ErrorUnmatched value="False" />
+          </Match>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxRegEx" />
+    </Node>
+    <Node ToolID="135">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.RecordID.RecordID">
+        <Position x="846" y="186" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FieldName>PositionL-R</FieldName>
+          <StartValue>1</StartValue>
+          <FieldType>Int32</FieldType>
+          <FieldSize>6</FieldSize>
+          <Position>0</Position>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxRecordID" />
+    </Node>
+    <Node ToolID="136">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+        <Position x="954" y="186" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Mode>Simple</Mode>
+          <Simple>
+            <Operator>=</Operator>
+            <Field>data</Field>
+            <Operands>
+              <IgnoreTimeInDateTime>True</IgnoreTimeInDateTime>
+              <DateType>fixed</DateType>
+              <PeriodDate>2024-12-10 06:53:25</PeriodDate>
+              <PeriodType>
+              </PeriodType>
+              <PeriodCount>0</PeriodCount>
+              <Operand>0</Operand>
+              <StartDate>2024-12-10 06:53:25</StartDate>
+              <EndDate>2024-12-10 06:53:25</EndDate>
+            </Operands>
+          </Simple>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>[data] = "0"</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+    </Node>
+    <Node ToolID="137">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="1134" y="174" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="[PositionL-R]+[length]" field="Next_PosD" size="2" type="Int16" />
+            <FormulaField expression="[PositionL-R]-[length]" field="Next_PosU" size="2" type="Int16" />
+            <FormulaField expression="[PositionL-R]+1" field="Next_PosR" size="2" type="Int16" />
+            <FormulaField expression="[PositionL-R]-1" field="Next_PosL" size="2" type="Int16" />
+            <FormulaField expression="[data]+1" field="Next_value" size="1" type="Byte" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>Next_PosD = [PositionL-R]+[length]
+Next_PosU = [PositionL-R]-[length]
+Next_PosR ...</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="138">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="750" y="186" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="data" selected="True" type="Byte" size="1" />
+            <SelectField field="*Unknown" selected="True" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="139">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Transpose.Transpose">
+        <Position x="1230" y="174" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <ErrorWarn>Warn</ErrorWarn>
+          <KeyFields>
+            <Field field="PositionL-R" />
+            <Field field="RecordID" />
+            <Field field="data" />
+            <Field field="length" />
+            <Field field="Next_value" />
+          </KeyFields>
+          <DataFields>
+            <Field field="PositionL-R" selected="False" />
+            <Field field="RecordID" selected="False" />
+            <Field field="data" selected="False" />
+            <Field field="length" selected="False" />
+            <Field field="Next_PosD" selected="True" />
+            <Field field="Next_PosU" selected="True" />
+            <Field field="Next_PosR" selected="True" />
+            <Field field="Next_PosL" selected="True" />
+            <Field field="Next_value" selected="False" />
+            <Field field="*Unknown" selected="False" />
+          </DataFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxTranspose" />
+    </Node>
+    <Node ToolID="140">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Join.Join">
+        <Position x="1326" y="186" />
+      </GuiSettings>
+      <Properties>
+        <Configuration joinByRecordPos="False">
+          <JoinInfo connection="Left">
+            <Field field="Value" />
+            <Field field="Next_value" />
+          </JoinInfo>
+          <JoinInfo connection="Right">
+            <Field field="PositionL-R" />
+            <Field field="data" />
+          </JoinInfo>
+          <SelectConfiguration>
+            <Configuration outputConnection="Join">
+              <OrderChanged value="False" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="Right_PositionL-R" selected="True" rename="Right_PositionL-R" input="Right_" />
+                <SelectField field="Right_RecordID" selected="True" rename="Right_RecordID" input="Right_" />
+                <SelectField field="Right_data" selected="True" rename="Right_data" input="Right_" />
+                <SelectField field="Right_length" selected="True" rename="Right_length" input="Right_" />
+                <SelectField field="*Unknown" selected="True" />
+              </SelectFields>
+            </Configuration>
+          </SelectConfiguration>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxJoin" />
+    </Node>
+    <Node ToolID="141">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="1422" y="186" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="PositionL-R" selected="True" rename="Trailhead" />
+            <SelectField field="length" selected="True" />
+            <SelectField field="Next_value" selected="True" rename="data" />
+            <SelectField field="Value" selected="True" rename="PositionL-R" />
+            <SelectField field="*Unknown" selected="False" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="142">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="1038" y="330" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="[PositionL-R]+[length]" field="Next_PosD" size="2" type="Int16" />
+            <FormulaField expression="[PositionL-R]-[length]" field="Next_PosU" size="2" type="Int16" />
+            <FormulaField expression="[PositionL-R]+1" field="Next_PosR" size="2" type="Int16" />
+            <FormulaField expression="[PositionL-R]-1" field="Next_PosL" size="2" type="Int16" />
+            <FormulaField expression="[data]+1" field="Next_value" size="1" type="Byte" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>Next_PosD = [PositionL-R]+[length]
+Next_PosU = [PositionL-R]-[length]
+Next_PosR ...</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="143">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Transpose.Transpose">
+        <Position x="1134" y="330" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <ErrorWarn>Warn</ErrorWarn>
+          <KeyFields>
+            <Field field="Trailhead" />
+            <Field field="length" />
+            <Field field="data" />
+            <Field field="PositionL-R" />
+            <Field field="Next_value" />
+          </KeyFields>
+          <DataFields>
+            <Field field="Trailhead" selected="False" />
+            <Field field="length" selected="False" />
+            <Field field="data" selected="False" />
+            <Field field="PositionL-R" selected="False" />
+            <Field field="Next_PosD" selected="True" />
+            <Field field="Next_PosU" selected="True" />
+            <Field field="Next_PosR" selected="True" />
+            <Field field="Next_PosL" selected="True" />
+            <Field field="Next_value" selected="False" />
+            <Field field="*Unknown" selected="False" />
+          </DataFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxTranspose" />
+    </Node>
+    <Node ToolID="144">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Join.Join">
+        <Position x="1266" y="342" />
+      </GuiSettings>
+      <Properties>
+        <Configuration joinByRecordPos="False">
+          <JoinInfo connection="Left">
+            <Field field="Value" />
+            <Field field="Next_value" />
+          </JoinInfo>
+          <JoinInfo connection="Right">
+            <Field field="PositionL-R" />
+            <Field field="data" />
+          </JoinInfo>
+          <SelectConfiguration>
+            <Configuration outputConnection="Join">
+              <OrderChanged value="False" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="Right_PositionL-R" selected="True" rename="Right_PositionL-R" input="Right_" />
+                <SelectField field="Right_RecordID" selected="True" rename="Right_RecordID" input="Right_" />
+                <SelectField field="Right_data" selected="True" rename="Right_data" input="Right_" />
+                <SelectField field="Right_length" selected="True" rename="Right_length" input="Right_" />
+                <SelectField field="*Unknown" selected="True" />
+              </SelectFields>
+            </Configuration>
+          </SelectConfiguration>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxJoin" />
+    </Node>
+    <Node ToolID="145">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="1374" y="342" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="Trailhead" selected="True" />
+            <SelectField field="length" selected="True" />
+            <SelectField field="PositionL-R" selected="False" rename="Trailhead" />
+            <SelectField field="Next_value" selected="True" rename="data" />
+            <SelectField field="Value" selected="True" rename="PositionL-R" />
+            <SelectField field="*Unknown" selected="False" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="146">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="1050" y="498" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="[PositionL-R]+[length]" field="Next_PosD" size="2" type="Int16" />
+            <FormulaField expression="[PositionL-R]-[length]" field="Next_PosU" size="2" type="Int16" />
+            <FormulaField expression="[PositionL-R]+1" field="Next_PosR" size="2" type="Int16" />
+            <FormulaField expression="[PositionL-R]-1" field="Next_PosL" size="2" type="Int16" />
+            <FormulaField expression="[data]+1" field="Next_value" size="1" type="Byte" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>Next_PosD = [PositionL-R]+[length]
+Next_PosU = [PositionL-R]-[length]
+Next_PosR ...</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="147">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Transpose.Transpose">
+        <Position x="1146" y="498" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <ErrorWarn>Warn</ErrorWarn>
+          <KeyFields>
+            <Field field="Trailhead" />
+            <Field field="length" />
+            <Field field="data" />
+            <Field field="PositionL-R" />
+            <Field field="Next_value" />
+          </KeyFields>
+          <DataFields>
+            <Field field="Trailhead" selected="False" />
+            <Field field="length" selected="False" />
+            <Field field="data" selected="False" />
+            <Field field="PositionL-R" selected="False" />
+            <Field field="Next_PosD" selected="True" />
+            <Field field="Next_PosU" selected="True" />
+            <Field field="Next_PosR" selected="True" />
+            <Field field="Next_PosL" selected="True" />
+            <Field field="Next_value" selected="False" />
+            <Field field="*Unknown" selected="False" />
+          </DataFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxTranspose" />
+    </Node>
+    <Node ToolID="148">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Join.Join">
+        <Position x="1278" y="510" />
+      </GuiSettings>
+      <Properties>
+        <Configuration joinByRecordPos="False">
+          <JoinInfo connection="Left">
+            <Field field="Value" />
+            <Field field="Next_value" />
+          </JoinInfo>
+          <JoinInfo connection="Right">
+            <Field field="PositionL-R" />
+            <Field field="data" />
+          </JoinInfo>
+          <SelectConfiguration>
+            <Configuration outputConnection="Join">
+              <OrderChanged value="False" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="Right_PositionL-R" selected="True" rename="Right_PositionL-R" input="Right_" />
+                <SelectField field="Right_RecordID" selected="True" rename="Right_RecordID" input="Right_" />
+                <SelectField field="Right_data" selected="True" rename="Right_data" input="Right_" />
+                <SelectField field="Right_length" selected="True" rename="Right_length" input="Right_" />
+                <SelectField field="*Unknown" selected="True" />
+              </SelectFields>
+            </Configuration>
+          </SelectConfiguration>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxJoin" />
+    </Node>
+    <Node ToolID="149">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="1386" y="510" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="Trailhead" selected="True" />
+            <SelectField field="length" selected="True" />
+            <SelectField field="PositionL-R" selected="False" rename="Trailhead" />
+            <SelectField field="Next_value" selected="True" rename="data" />
+            <SelectField field="Value" selected="True" rename="PositionL-R" />
+            <SelectField field="*Unknown" selected="False" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="150">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="1050" y="666" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="[PositionL-R]+[length]" field="Next_PosD" size="2" type="Int16" />
+            <FormulaField expression="[PositionL-R]-[length]" field="Next_PosU" size="2" type="Int16" />
+            <FormulaField expression="[PositionL-R]+1" field="Next_PosR" size="2" type="Int16" />
+            <FormulaField expression="[PositionL-R]-1" field="Next_PosL" size="2" type="Int16" />
+            <FormulaField expression="[data]+1" field="Next_value" size="1" type="Byte" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>Next_PosD = [PositionL-R]+[length]
+Next_PosU = [PositionL-R]-[length]
+Next_PosR ...</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="151">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Transpose.Transpose">
+        <Position x="1146" y="666" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <ErrorWarn>Warn</ErrorWarn>
+          <KeyFields>
+            <Field field="Trailhead" />
+            <Field field="length" />
+            <Field field="data" />
+            <Field field="PositionL-R" />
+            <Field field="Next_value" />
+          </KeyFields>
+          <DataFields>
+            <Field field="Trailhead" selected="False" />
+            <Field field="length" selected="False" />
+            <Field field="data" selected="False" />
+            <Field field="PositionL-R" selected="False" />
+            <Field field="Next_PosD" selected="True" />
+            <Field field="Next_PosU" selected="True" />
+            <Field field="Next_PosR" selected="True" />
+            <Field field="Next_PosL" selected="True" />
+            <Field field="Next_value" selected="False" />
+            <Field field="*Unknown" selected="False" />
+          </DataFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxTranspose" />
+    </Node>
+    <Node ToolID="152">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Join.Join">
+        <Position x="1278" y="678" />
+      </GuiSettings>
+      <Properties>
+        <Configuration joinByRecordPos="False">
+          <JoinInfo connection="Left">
+            <Field field="Value" />
+            <Field field="Next_value" />
+          </JoinInfo>
+          <JoinInfo connection="Right">
+            <Field field="PositionL-R" />
+            <Field field="data" />
+          </JoinInfo>
+          <SelectConfiguration>
+            <Configuration outputConnection="Join">
+              <OrderChanged value="False" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="Right_PositionL-R" selected="True" rename="Right_PositionL-R" input="Right_" />
+                <SelectField field="Right_RecordID" selected="True" rename="Right_RecordID" input="Right_" />
+                <SelectField field="Right_data" selected="True" rename="Right_data" input="Right_" />
+                <SelectField field="Right_length" selected="True" rename="Right_length" input="Right_" />
+                <SelectField field="*Unknown" selected="True" />
+              </SelectFields>
+            </Configuration>
+          </SelectConfiguration>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxJoin" />
+    </Node>
+    <Node ToolID="153">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="1386" y="678" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="Trailhead" selected="True" />
+            <SelectField field="length" selected="True" />
+            <SelectField field="PositionL-R" selected="False" rename="Trailhead" />
+            <SelectField field="Next_value" selected="True" rename="data" />
+            <SelectField field="Value" selected="True" rename="PositionL-R" />
+            <SelectField field="*Unknown" selected="False" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="154">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="1062" y="846" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="[PositionL-R]+[length]" field="Next_PosD" size="2" type="Int16" />
+            <FormulaField expression="[PositionL-R]-[length]" field="Next_PosU" size="2" type="Int16" />
+            <FormulaField expression="[PositionL-R]+1" field="Next_PosR" size="2" type="Int16" />
+            <FormulaField expression="[PositionL-R]-1" field="Next_PosL" size="2" type="Int16" />
+            <FormulaField expression="[data]+1" field="Next_value" size="1" type="Byte" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>Next_PosD = [PositionL-R]+[length]
+Next_PosU = [PositionL-R]-[length]
+Next_PosR ...</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="155">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Transpose.Transpose">
+        <Position x="1182" y="846" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <ErrorWarn>Warn</ErrorWarn>
+          <KeyFields>
+            <Field field="Trailhead" />
+            <Field field="length" />
+            <Field field="data" />
+            <Field field="PositionL-R" />
+            <Field field="Next_value" />
+          </KeyFields>
+          <DataFields>
+            <Field field="Trailhead" selected="False" />
+            <Field field="length" selected="False" />
+            <Field field="data" selected="False" />
+            <Field field="PositionL-R" selected="False" />
+            <Field field="Next_PosD" selected="True" />
+            <Field field="Next_PosU" selected="True" />
+            <Field field="Next_PosR" selected="True" />
+            <Field field="Next_PosL" selected="True" />
+            <Field field="Next_value" selected="False" />
+            <Field field="*Unknown" selected="False" />
+          </DataFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxTranspose" />
+    </Node>
+    <Node ToolID="156">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Join.Join">
+        <Position x="1326" y="858" />
+      </GuiSettings>
+      <Properties>
+        <Configuration joinByRecordPos="False">
+          <JoinInfo connection="Left">
+            <Field field="Value" />
+            <Field field="Next_value" />
+          </JoinInfo>
+          <JoinInfo connection="Right">
+            <Field field="PositionL-R" />
+            <Field field="data" />
+          </JoinInfo>
+          <SelectConfiguration>
+            <Configuration outputConnection="Join">
+              <OrderChanged value="False" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="Right_PositionL-R" selected="True" rename="Right_PositionL-R" input="Right_" />
+                <SelectField field="Right_RecordID" selected="True" rename="Right_RecordID" input="Right_" />
+                <SelectField field="Right_data" selected="True" rename="Right_data" input="Right_" />
+                <SelectField field="Right_length" selected="True" rename="Right_length" input="Right_" />
+                <SelectField field="*Unknown" selected="True" />
+              </SelectFields>
+            </Configuration>
+          </SelectConfiguration>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxJoin" />
+    </Node>
+    <Node ToolID="157">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="1422" y="858" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="Trailhead" selected="True" />
+            <SelectField field="length" selected="True" />
+            <SelectField field="PositionL-R" selected="False" rename="Trailhead" />
+            <SelectField field="Next_value" selected="True" rename="data" />
+            <SelectField field="Value" selected="True" rename="PositionL-R" />
+            <SelectField field="*Unknown" selected="False" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="158">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="1062" y="1026" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="[PositionL-R]+[length]" field="Next_PosD" size="2" type="Int16" />
+            <FormulaField expression="[PositionL-R]-[length]" field="Next_PosU" size="2" type="Int16" />
+            <FormulaField expression="[PositionL-R]+1" field="Next_PosR" size="2" type="Int16" />
+            <FormulaField expression="[PositionL-R]-1" field="Next_PosL" size="2" type="Int16" />
+            <FormulaField expression="[data]+1" field="Next_value" size="1" type="Byte" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>Next_PosD = [PositionL-R]+[length]
+Next_PosU = [PositionL-R]-[length]
+Next_PosR ...</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="159">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Transpose.Transpose">
+        <Position x="1158" y="1026" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <ErrorWarn>Warn</ErrorWarn>
+          <KeyFields>
+            <Field field="Trailhead" />
+            <Field field="length" />
+            <Field field="data" />
+            <Field field="PositionL-R" />
+            <Field field="Next_value" />
+          </KeyFields>
+          <DataFields>
+            <Field field="Trailhead" selected="False" />
+            <Field field="length" selected="False" />
+            <Field field="data" selected="False" />
+            <Field field="PositionL-R" selected="False" />
+            <Field field="Next_PosD" selected="True" />
+            <Field field="Next_PosU" selected="True" />
+            <Field field="Next_PosR" selected="True" />
+            <Field field="Next_PosL" selected="True" />
+            <Field field="Next_value" selected="False" />
+            <Field field="*Unknown" selected="False" />
+          </DataFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxTranspose" />
+    </Node>
+    <Node ToolID="160">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Join.Join">
+        <Position x="1302" y="1038" />
+      </GuiSettings>
+      <Properties>
+        <Configuration joinByRecordPos="False">
+          <JoinInfo connection="Left">
+            <Field field="Value" />
+            <Field field="Next_value" />
+          </JoinInfo>
+          <JoinInfo connection="Right">
+            <Field field="PositionL-R" />
+            <Field field="data" />
+          </JoinInfo>
+          <SelectConfiguration>
+            <Configuration outputConnection="Join">
+              <OrderChanged value="False" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="Right_PositionL-R" selected="True" rename="Right_PositionL-R" input="Right_" />
+                <SelectField field="Right_RecordID" selected="True" rename="Right_RecordID" input="Right_" />
+                <SelectField field="Right_data" selected="True" rename="Right_data" input="Right_" />
+                <SelectField field="Right_length" selected="True" rename="Right_length" input="Right_" />
+                <SelectField field="*Unknown" selected="True" />
+              </SelectFields>
+            </Configuration>
+          </SelectConfiguration>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxJoin" />
+    </Node>
+    <Node ToolID="161">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="1398" y="1038" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="Trailhead" selected="True" />
+            <SelectField field="length" selected="True" />
+            <SelectField field="PositionL-R" selected="False" rename="Trailhead" />
+            <SelectField field="Next_value" selected="True" rename="data" />
+            <SelectField field="Value" selected="True" rename="PositionL-R" />
+            <SelectField field="*Unknown" selected="False" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="162">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="1062" y="1218" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="[PositionL-R]+[length]" field="Next_PosD" size="2" type="Int16" />
+            <FormulaField expression="[PositionL-R]-[length]" field="Next_PosU" size="2" type="Int16" />
+            <FormulaField expression="[PositionL-R]+1" field="Next_PosR" size="2" type="Int16" />
+            <FormulaField expression="[PositionL-R]-1" field="Next_PosL" size="2" type="Int16" />
+            <FormulaField expression="[data]+1" field="Next_value" size="1" type="Byte" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>Next_PosD = [PositionL-R]+[length]
+Next_PosU = [PositionL-R]-[length]
+Next_PosR ...</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="163">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Transpose.Transpose">
+        <Position x="1158" y="1218" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <ErrorWarn>Warn</ErrorWarn>
+          <KeyFields>
+            <Field field="Trailhead" />
+            <Field field="length" />
+            <Field field="data" />
+            <Field field="PositionL-R" />
+            <Field field="Next_value" />
+          </KeyFields>
+          <DataFields>
+            <Field field="Trailhead" selected="False" />
+            <Field field="length" selected="False" />
+            <Field field="data" selected="False" />
+            <Field field="PositionL-R" selected="False" />
+            <Field field="Next_PosD" selected="True" />
+            <Field field="Next_PosU" selected="True" />
+            <Field field="Next_PosR" selected="True" />
+            <Field field="Next_PosL" selected="True" />
+            <Field field="Next_value" selected="False" />
+            <Field field="*Unknown" selected="False" />
+          </DataFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxTranspose" />
+    </Node>
+    <Node ToolID="164">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Join.Join">
+        <Position x="1302" y="1230" />
+      </GuiSettings>
+      <Properties>
+        <Configuration joinByRecordPos="False">
+          <JoinInfo connection="Left">
+            <Field field="Value" />
+            <Field field="Next_value" />
+          </JoinInfo>
+          <JoinInfo connection="Right">
+            <Field field="PositionL-R" />
+            <Field field="data" />
+          </JoinInfo>
+          <SelectConfiguration>
+            <Configuration outputConnection="Join">
+              <OrderChanged value="False" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="Right_PositionL-R" selected="True" rename="Right_PositionL-R" input="Right_" />
+                <SelectField field="Right_RecordID" selected="True" rename="Right_RecordID" input="Right_" />
+                <SelectField field="Right_data" selected="True" rename="Right_data" input="Right_" />
+                <SelectField field="Right_length" selected="True" rename="Right_length" input="Right_" />
+                <SelectField field="*Unknown" selected="True" />
+              </SelectFields>
+            </Configuration>
+          </SelectConfiguration>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxJoin" />
+    </Node>
+    <Node ToolID="165">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="1398" y="1230" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="Trailhead" selected="True" />
+            <SelectField field="length" selected="True" />
+            <SelectField field="PositionL-R" selected="False" rename="Trailhead" />
+            <SelectField field="Next_value" selected="True" rename="data" />
+            <SelectField field="Value" selected="True" rename="PositionL-R" />
+            <SelectField field="*Unknown" selected="False" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="166">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="1074" y="1410" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="[PositionL-R]+[length]" field="Next_PosD" size="2" type="Int16" />
+            <FormulaField expression="[PositionL-R]-[length]" field="Next_PosU" size="2" type="Int16" />
+            <FormulaField expression="[PositionL-R]+1" field="Next_PosR" size="2" type="Int16" />
+            <FormulaField expression="[PositionL-R]-1" field="Next_PosL" size="2" type="Int16" />
+            <FormulaField expression="[data]+1" field="Next_value" size="1" type="Byte" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>Next_PosD = [PositionL-R]+[length]
+Next_PosU = [PositionL-R]-[length]
+Next_PosR ...</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="167">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Transpose.Transpose">
+        <Position x="1170" y="1410" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <ErrorWarn>Warn</ErrorWarn>
+          <KeyFields>
+            <Field field="Trailhead" />
+            <Field field="length" />
+            <Field field="data" />
+            <Field field="PositionL-R" />
+            <Field field="Next_value" />
+          </KeyFields>
+          <DataFields>
+            <Field field="Trailhead" selected="False" />
+            <Field field="length" selected="False" />
+            <Field field="data" selected="False" />
+            <Field field="PositionL-R" selected="False" />
+            <Field field="Next_PosD" selected="True" />
+            <Field field="Next_PosU" selected="True" />
+            <Field field="Next_PosR" selected="True" />
+            <Field field="Next_PosL" selected="True" />
+            <Field field="Next_value" selected="False" />
+            <Field field="*Unknown" selected="False" />
+          </DataFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxTranspose" />
+    </Node>
+    <Node ToolID="168">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Join.Join">
+        <Position x="1314" y="1422" />
+      </GuiSettings>
+      <Properties>
+        <Configuration joinByRecordPos="False">
+          <JoinInfo connection="Left">
+            <Field field="Value" />
+            <Field field="Next_value" />
+          </JoinInfo>
+          <JoinInfo connection="Right">
+            <Field field="PositionL-R" />
+            <Field field="data" />
+          </JoinInfo>
+          <SelectConfiguration>
+            <Configuration outputConnection="Join">
+              <OrderChanged value="False" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="Right_PositionL-R" selected="True" rename="Right_PositionL-R" input="Right_" />
+                <SelectField field="Right_RecordID" selected="True" rename="Right_RecordID" input="Right_" />
+                <SelectField field="Right_data" selected="True" rename="Right_data" input="Right_" />
+                <SelectField field="Right_length" selected="True" rename="Right_length" input="Right_" />
+                <SelectField field="*Unknown" selected="True" />
+              </SelectFields>
+            </Configuration>
+          </SelectConfiguration>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxJoin" />
+    </Node>
+    <Node ToolID="169">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="1410" y="1422" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="Trailhead" selected="True" />
+            <SelectField field="length" selected="True" />
+            <SelectField field="PositionL-R" selected="False" rename="Trailhead" />
+            <SelectField field="Next_value" selected="True" rename="data" />
+            <SelectField field="Value" selected="True" rename="PositionL-R" />
+            <SelectField field="*Unknown" selected="False" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="170">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="1062" y="1590" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="[PositionL-R]+[length]" field="Next_PosD" size="2" type="Int16" />
+            <FormulaField expression="[PositionL-R]-[length]" field="Next_PosU" size="2" type="Int16" />
+            <FormulaField expression="[PositionL-R]+1" field="Next_PosR" size="2" type="Int16" />
+            <FormulaField expression="[PositionL-R]-1" field="Next_PosL" size="2" type="Int16" />
+            <FormulaField expression="[data]+1" field="Next_value" size="1" type="Byte" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>Next_PosD = [PositionL-R]+[length]
+Next_PosU = [PositionL-R]-[length]
+Next_PosR ...</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="171">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Transpose.Transpose">
+        <Position x="1158" y="1590" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <ErrorWarn>Warn</ErrorWarn>
+          <KeyFields>
+            <Field field="Trailhead" />
+            <Field field="length" />
+            <Field field="data" />
+            <Field field="PositionL-R" />
+            <Field field="Next_value" />
+          </KeyFields>
+          <DataFields>
+            <Field field="Trailhead" selected="False" />
+            <Field field="length" selected="False" />
+            <Field field="data" selected="False" />
+            <Field field="PositionL-R" selected="False" />
+            <Field field="Next_PosD" selected="True" />
+            <Field field="Next_PosU" selected="True" />
+            <Field field="Next_PosR" selected="True" />
+            <Field field="Next_PosL" selected="True" />
+            <Field field="Next_value" selected="False" />
+            <Field field="*Unknown" selected="False" />
+          </DataFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxTranspose" />
+    </Node>
+    <Node ToolID="172">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Join.Join">
+        <Position x="1302" y="1614" />
+      </GuiSettings>
+      <Properties>
+        <Configuration joinByRecordPos="False">
+          <JoinInfo connection="Left">
+            <Field field="Value" />
+            <Field field="Next_value" />
+          </JoinInfo>
+          <JoinInfo connection="Right">
+            <Field field="PositionL-R" />
+            <Field field="data" />
+          </JoinInfo>
+          <SelectConfiguration>
+            <Configuration outputConnection="Join">
+              <OrderChanged value="False" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="Right_PositionL-R" selected="True" rename="Right_PositionL-R" input="Right_" />
+                <SelectField field="Right_RecordID" selected="True" rename="Right_RecordID" input="Right_" />
+                <SelectField field="Right_data" selected="True" rename="Right_data" input="Right_" />
+                <SelectField field="Right_length" selected="True" rename="Right_length" input="Right_" />
+                <SelectField field="*Unknown" selected="True" />
+              </SelectFields>
+            </Configuration>
+          </SelectConfiguration>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxJoin" />
+    </Node>
+    <Node ToolID="173">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="1398" y="1614" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="Trailhead" selected="True" />
+            <SelectField field="length" selected="True" />
+            <SelectField field="PositionL-R" selected="False" rename="Trailhead" />
+            <SelectField field="Next_value" selected="True" rename="data" />
+            <SelectField field="Value" selected="True" rename="PositionL-R" />
+            <SelectField field="*Unknown" selected="False" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="174">
+      <GuiSettings Plugin="AlteryxSpatialPluginsGui.Summarize.Summarize">
+        <Position x="1518" y="1614" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <SummarizeFields>
+            <SummarizeField field="Trailhead" action="GroupBy" rename="Trailhead" />
+            <SummarizeField field="PositionL-R" action="CountDistinct" rename="CountDistinct_PositionL-R" />
+          </SummarizeFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxSpatialPluginsEngine.dll" EngineDllEntryPoint="AlteryxSummarize" />
+    </Node>
+    <Node ToolID="175">
+      <GuiSettings Plugin="AlteryxSpatialPluginsGui.Summarize.Summarize">
+        <Position x="1662" y="1614" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <SummarizeFields>
+            <SummarizeField field="CountDistinct_PositionL-R" action="Sum" rename="Sum_CountDistinct_PositionL-R" />
+          </SummarizeFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>Part 1</AnnotationText>
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxSpatialPluginsEngine.dll" EngineDllEntryPoint="AlteryxSummarize" />
+    </Node>
+    <Node ToolID="176">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.TextInput.TextInput">
+        <Position x="1518" y="1734" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <NumRows value="228" />
+          <Fields>
+            <Field name="ID" />
+            <Field name="Count" />
+          </Fields>
+          <Data>
+            <r>
+              <c>4</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>13</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>23</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>28</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>35</c>
+              <c>1</c>
+            </r>
+            <r>
+              <c>48</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>50</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>59</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>62</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>70</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>79</c>
+              <c>3</c>
+            </r>
+            <r>
+              <c>89</c>
+              <c>1</c>
+            </r>
+            <r>
+              <c>90</c>
+              <c>1</c>
+            </r>
+            <r>
+              <c>96</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>123</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>125</c>
+              <c>3</c>
+            </r>
+            <r>
+              <c>144</c>
+              <c>3</c>
+            </r>
+            <r>
+              <c>151</c>
+              <c>1</c>
+            </r>
+            <r>
+              <c>165</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>176</c>
+              <c>1</c>
+            </r>
+            <r>
+              <c>198</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>200</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>208</c>
+              <c>1</c>
+            </r>
+            <r>
+              <c>219</c>
+              <c>1</c>
+            </r>
+            <r>
+              <c>225</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>232</c>
+              <c>5</c>
+            </r>
+            <r>
+              <c>234</c>
+              <c>3</c>
+            </r>
+            <r>
+              <c>240</c>
+              <c>1</c>
+            </r>
+            <r>
+              <c>257</c>
+              <c>1</c>
+            </r>
+            <r>
+              <c>278</c>
+              <c>5</c>
+            </r>
+            <r>
+              <c>309</c>
+              <c>3</c>
+            </r>
+            <r>
+              <c>319</c>
+              <c>4</c>
+            </r>
+            <r>
+              <c>321</c>
+              <c>4</c>
+            </r>
+            <r>
+              <c>324</c>
+              <c>3</c>
+            </r>
+            <r>
+              <c>332</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>334</c>
+              <c>6</c>
+            </r>
+            <r>
+              <c>336</c>
+              <c>4</c>
+            </r>
+            <r>
+              <c>338</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>341</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>350</c>
+              <c>3</c>
+            </r>
+            <r>
+              <c>359</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>363</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>368</c>
+              <c>3</c>
+            </r>
+            <r>
+              <c>373</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>382</c>
+              <c>4</c>
+            </r>
+            <r>
+              <c>383</c>
+              <c>3</c>
+            </r>
+            <r>
+              <c>418</c>
+              <c>1</c>
+            </r>
+            <r>
+              <c>420</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>431</c>
+              <c>1</c>
+            </r>
+            <r>
+              <c>438</c>
+              <c>3</c>
+            </r>
+            <r>
+              <c>442</c>
+              <c>3</c>
+            </r>
+            <r>
+              <c>448</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>466</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>470</c>
+              <c>4</c>
+            </r>
+            <r>
+              <c>487</c>
+              <c>3</c>
+            </r>
+            <r>
+              <c>498</c>
+              <c>1</c>
+            </r>
+            <r>
+              <c>517</c>
+              <c>3</c>
+            </r>
+            <r>
+              <c>530</c>
+              <c>4</c>
+            </r>
+            <r>
+              <c>532</c>
+              <c>1</c>
+            </r>
+            <r>
+              <c>537</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>540</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>544</c>
+              <c>1</c>
+            </r>
+            <r>
+              <c>547</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>554</c>
+              <c>3</c>
+            </r>
+            <r>
+              <c>570</c>
+              <c>1</c>
+            </r>
+            <r>
+              <c>581</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>604</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>607</c>
+              <c>4</c>
+            </r>
+            <r>
+              <c>619</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>622</c>
+              <c>1</c>
+            </r>
+            <r>
+              <c>633</c>
+              <c>1</c>
+            </r>
+            <r>
+              <c>644</c>
+              <c>6</c>
+            </r>
+            <r>
+              <c>646</c>
+              <c>3</c>
+            </r>
+            <r>
+              <c>665</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>680</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>689</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>695</c>
+              <c>4</c>
+            </r>
+            <r>
+              <c>704</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>708</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>715</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>729</c>
+              <c>1</c>
+            </r>
+            <r>
+              <c>743</c>
+              <c>4</c>
+            </r>
+            <r>
+              <c>772</c>
+              <c>3</c>
+            </r>
+            <r>
+              <c>777</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>793</c>
+              <c>1</c>
+            </r>
+            <r>
+              <c>807</c>
+              <c>4</c>
+            </r>
+            <r>
+              <c>809</c>
+              <c>3</c>
+            </r>
+            <r>
+              <c>814</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>838</c>
+              <c>1</c>
+            </r>
+            <r>
+              <c>843</c>
+              <c>4</c>
+            </r>
+            <r>
+              <c>847</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>860</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>861</c>
+              <c>4</c>
+            </r>
+            <r>
+              <c>863</c>
+              <c>4</c>
+            </r>
+            <r>
+              <c>866</c>
+              <c>3</c>
+            </r>
+            <r>
+              <c>873</c>
+              <c>1</c>
+            </r>
+            <r>
+              <c>874</c>
+              <c>3</c>
+            </r>
+            <r>
+              <c>878</c>
+              <c>3</c>
+            </r>
+            <r>
+              <c>883</c>
+              <c>3</c>
+            </r>
+            <r>
+              <c>895</c>
+              <c>4</c>
+            </r>
+            <r>
+              <c>925</c>
+              <c>3</c>
+            </r>
+            <r>
+              <c>955</c>
+              <c>4</c>
+            </r>
+            <r>
+              <c>958</c>
+              <c>3</c>
+            </r>
+            <r>
+              <c>964</c>
+              <c>6</c>
+            </r>
+            <r>
+              <c>970</c>
+              <c>3</c>
+            </r>
+            <r>
+              <c>971</c>
+              <c>3</c>
+            </r>
+            <r>
+              <c>973</c>
+              <c>3</c>
+            </r>
+            <r>
+              <c>984</c>
+              <c>1</c>
+            </r>
+            <r>
+              <c>990</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>993</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>1001</c>
+              <c>4</c>
+            </r>
+            <r>
+              <c>1005</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>1010</c>
+              <c>9</c>
+            </r>
+            <r>
+              <c>1031</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>1054</c>
+              <c>6</c>
+            </r>
+            <r>
+              <c>1073</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>1074</c>
+              <c>1</c>
+            </r>
+            <r>
+              <c>1086</c>
+              <c>1</c>
+            </r>
+            <r>
+              <c>1105</c>
+              <c>1</c>
+            </r>
+            <r>
+              <c>1111</c>
+              <c>5</c>
+            </r>
+            <r>
+              <c>1113</c>
+              <c>5</c>
+            </r>
+            <r>
+              <c>1133</c>
+              <c>4</c>
+            </r>
+            <r>
+              <c>1135</c>
+              <c>6</c>
+            </r>
+            <r>
+              <c>1143</c>
+              <c>3</c>
+            </r>
+            <r>
+              <c>1148</c>
+              <c>3</c>
+            </r>
+            <r>
+              <c>1151</c>
+              <c>1</c>
+            </r>
+            <r>
+              <c>1155</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>1162</c>
+              <c>1</c>
+            </r>
+            <r>
+              <c>1191</c>
+              <c>3</c>
+            </r>
+            <r>
+              <c>1197</c>
+              <c>1</c>
+            </r>
+            <r>
+              <c>1212</c>
+              <c>4</c>
+            </r>
+            <r>
+              <c>1214</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>1217</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>1222</c>
+              <c>1</c>
+            </r>
+            <r>
+              <c>1231</c>
+              <c>3</c>
+            </r>
+            <r>
+              <c>1233</c>
+              <c>3</c>
+            </r>
+            <r>
+              <c>1240</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>1242</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>1252</c>
+              <c>4</c>
+            </r>
+            <r>
+              <c>1262</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>1275</c>
+              <c>1</c>
+            </r>
+            <r>
+              <c>1291</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>1294</c>
+              <c>4</c>
+            </r>
+            <r>
+              <c>1300</c>
+              <c>4</c>
+            </r>
+            <r>
+              <c>1311</c>
+              <c>1</c>
+            </r>
+            <r>
+              <c>1318</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>1322</c>
+              <c>1</c>
+            </r>
+            <r>
+              <c>1328</c>
+              <c>3</c>
+            </r>
+            <r>
+              <c>1362</c>
+              <c>1</c>
+            </r>
+            <r>
+              <c>1368</c>
+              <c>1</c>
+            </r>
+            <r>
+              <c>1371</c>
+              <c>3</c>
+            </r>
+            <r>
+              <c>1374</c>
+              <c>3</c>
+            </r>
+            <r>
+              <c>1382</c>
+              <c>3</c>
+            </r>
+            <r>
+              <c>1398</c>
+              <c>3</c>
+            </r>
+            <r>
+              <c>1401</c>
+              <c>1</c>
+            </r>
+            <r>
+              <c>1412</c>
+              <c>1</c>
+            </r>
+            <r>
+              <c>1436</c>
+              <c>6</c>
+            </r>
+            <r>
+              <c>1437</c>
+              <c>3</c>
+            </r>
+            <r>
+              <c>1444</c>
+              <c>3</c>
+            </r>
+            <r>
+              <c>1445</c>
+              <c>1</c>
+            </r>
+            <r>
+              <c>1451</c>
+              <c>1</c>
+            </r>
+            <r>
+              <c>1462</c>
+              <c>1</c>
+            </r>
+            <r>
+              <c>1464</c>
+              <c>1</c>
+            </r>
+            <r>
+              <c>1467</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>1485</c>
+              <c>3</c>
+            </r>
+            <r>
+              <c>1491</c>
+              <c>1</c>
+            </r>
+            <r>
+              <c>1499</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>1520</c>
+              <c>3</c>
+            </r>
+            <r>
+              <c>1521</c>
+              <c>1</c>
+            </r>
+            <r>
+              <c>1525</c>
+              <c>3</c>
+            </r>
+            <r>
+              <c>1532</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>1545</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>1549</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>1553</c>
+              <c>3</c>
+            </r>
+            <r>
+              <c>1557</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>1568</c>
+              <c>6</c>
+            </r>
+            <r>
+              <c>1570</c>
+              <c>9</c>
+            </r>
+            <r>
+              <c>1575</c>
+              <c>3</c>
+            </r>
+            <r>
+              <c>1576</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>1585</c>
+              <c>1</c>
+            </r>
+            <r>
+              <c>1591</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>1603</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>1608</c>
+              <c>3</c>
+            </r>
+            <r>
+              <c>1614</c>
+              <c>6</c>
+            </r>
+            <r>
+              <c>1672</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>1676</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>1680</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>1690</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>1699</c>
+              <c>3</c>
+            </r>
+            <r>
+              <c>1703</c>
+              <c>4</c>
+            </r>
+            <r>
+              <c>1718</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>1728</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>1747</c>
+              <c>4</c>
+            </r>
+            <r>
+              <c>1752</c>
+              <c>3</c>
+            </r>
+            <r>
+              <c>1756</c>
+              <c>1</c>
+            </r>
+            <r>
+              <c>1758</c>
+              <c>1</c>
+            </r>
+            <r>
+              <c>1764</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>1778</c>
+              <c>1</c>
+            </r>
+            <r>
+              <c>1783</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>1791</c>
+              <c>6</c>
+            </r>
+            <r>
+              <c>1793</c>
+              <c>4</c>
+            </r>
+            <r>
+              <c>1824</c>
+              <c>4</c>
+            </r>
+            <r>
+              <c>1831</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>1833</c>
+              <c>6</c>
+            </r>
+            <r>
+              <c>1837</c>
+              <c>6</c>
+            </r>
+            <r>
+              <c>1841</c>
+              <c>4</c>
+            </r>
+            <r>
+              <c>1858</c>
+              <c>3</c>
+            </r>
+            <r>
+              <c>1878</c>
+              <c>1</c>
+            </r>
+            <r>
+              <c>1879</c>
+              <c>12</c>
+            </r>
+            <r>
+              <c>1881</c>
+              <c>12</c>
+            </r>
+            <r>
+              <c>1887</c>
+              <c>4</c>
+            </r>
+            <r>
+              <c>1890</c>
+              <c>1</c>
+            </r>
+            <r>
+              <c>1891</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>1897</c>
+              <c>1</c>
+            </r>
+            <r>
+              <c>1898</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>1899</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>1910</c>
+              <c>1</c>
+            </r>
+            <r>
+              <c>1914</c>
+              <c>4</c>
+            </r>
+            <r>
+              <c>1924</c>
+              <c>1</c>
+            </r>
+            <r>
+              <c>1933</c>
+              <c>5</c>
+            </r>
+            <r>
+              <c>1935</c>
+              <c>3</c>
+            </r>
+            <r>
+              <c>1951</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>1957</c>
+              <c>1</c>
+            </r>
+            <r>
+              <c>1973</c>
+              <c>7</c>
+            </r>
+            <r>
+              <c>1987</c>
+              <c>2</c>
+            </r>
+            <r>
+              <c>2006</c>
+              <c>4</c>
+            </r>
+            <r>
+              <c>2015</c>
+              <c>6</c>
+            </r>
+            <r>
+              <c>2017</c>
+              <c>7</c>
+            </r>
+          </Data>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxTextInput" />
+    </Node>
+    <Node ToolID="177">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Join.Join">
+        <Position x="1614" y="1674" />
+      </GuiSettings>
+      <Properties>
+        <Configuration joinByRecordPos="False">
+          <JoinInfo connection="Left">
+            <Field field="Trailhead" />
+            <Field field="CountDistinct_PositionL-R" />
+          </JoinInfo>
+          <JoinInfo connection="Right">
+            <Field field="ID" />
+            <Field field="Count" />
+          </JoinInfo>
+          <SelectConfiguration>
+            <Configuration outputConnection="Join">
+              <OrderChanged value="False" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="*Unknown" selected="True" />
+              </SelectFields>
+            </Configuration>
+          </SelectConfiguration>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxJoin" />
+    </Node>
+    <Node ToolID="179">
+      <GuiSettings>
+        <Position x="1530" y="1830" />
+      </GuiSettings>
+      <Properties>
+        <Configuration />
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>Part 2</AnnotationText>
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <Dependencies>
+          <Implicit />
+        </Dependencies>
+      </Properties>
+      <EngineSettings Macro="CountRecords.yxmc" />
+    </Node>
+    <Node ToolID="180">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+        <Position x="1038" y="150" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Expression>[PositionL-R] = 1756
+//1=1</Expression>
+          <Mode>Custom</Mode>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>[PositionL-R] = 1756
+//1=1</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+    </Node>
+  </Nodes>
+  <Connections>
+    <Connection>
+      <Origin ToolID="1" Connection="Output" />
+      <Destination ToolID="79" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="1" Connection="Output" />
+      <Destination ToolID="4" Connection="Test" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="3" Connection="Output" />
+      <Destination ToolID="4" Connection="Production" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="3" Connection="Output" />
+      <Destination ToolID="80" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="3" Connection="Output" />
+      <Destination ToolID="128" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="4" Connection="Output" />
+      <Destination ToolID="130" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="130" Connection="Output" />
+      <Destination ToolID="133" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="133" Connection="Output" />
+      <Destination ToolID="134" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="134" Connection="Output" />
+      <Destination ToolID="138" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="135" Connection="Output" />
+      <Destination ToolID="136" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="136" Connection="False" />
+      <Destination ToolID="144" Connection="Right" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="143" Connection="Output" />
+      <Destination ToolID="144" Connection="Left" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="136" Connection="False" />
+      <Destination ToolID="148" Connection="Right" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="147" Connection="Output" />
+      <Destination ToolID="148" Connection="Left" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="136" Connection="False" />
+      <Destination ToolID="152" Connection="Right" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="151" Connection="Output" />
+      <Destination ToolID="152" Connection="Left" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="136" Connection="False" />
+      <Destination ToolID="156" Connection="Right" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="155" Connection="Output" />
+      <Destination ToolID="156" Connection="Left" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="136" Connection="False" />
+      <Destination ToolID="160" Connection="Right" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="159" Connection="Output" />
+      <Destination ToolID="160" Connection="Left" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="136" Connection="False" />
+      <Destination ToolID="164" Connection="Right" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="163" Connection="Output" />
+      <Destination ToolID="164" Connection="Left" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="136" Connection="False" />
+      <Destination ToolID="168" Connection="Right" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="167" Connection="Output" />
+      <Destination ToolID="168" Connection="Left" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="136" Connection="False" />
+      <Destination ToolID="172" Connection="Right" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="171" Connection="Output" />
+      <Destination ToolID="172" Connection="Left" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="136" Connection="False" />
+      <Destination ToolID="140" Connection="Right" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="139" Connection="Output" />
+      <Destination ToolID="140" Connection="Left" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="136" Connection="True" />
+      <Destination ToolID="180" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="137" Connection="Output" />
+      <Destination ToolID="139" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="138" Connection="Output" />
+      <Destination ToolID="135" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="140" Connection="Join" />
+      <Destination ToolID="141" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="141" Connection="Output" />
+      <Destination ToolID="142" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="142" Connection="Output" />
+      <Destination ToolID="143" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="144" Connection="Join" />
+      <Destination ToolID="145" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="145" Connection="Output" />
+      <Destination ToolID="146" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="146" Connection="Output" />
+      <Destination ToolID="147" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="148" Connection="Join" />
+      <Destination ToolID="149" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="149" Connection="Output" />
+      <Destination ToolID="150" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="150" Connection="Output" />
+      <Destination ToolID="151" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="152" Connection="Join" />
+      <Destination ToolID="153" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="153" Connection="Output" />
+      <Destination ToolID="154" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="154" Connection="Output" />
+      <Destination ToolID="155" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="156" Connection="Join" />
+      <Destination ToolID="157" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="157" Connection="Output" />
+      <Destination ToolID="158" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="158" Connection="Output" />
+      <Destination ToolID="159" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="160" Connection="Join" />
+      <Destination ToolID="161" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="161" Connection="Output" />
+      <Destination ToolID="162" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="162" Connection="Output" />
+      <Destination ToolID="163" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="164" Connection="Join" />
+      <Destination ToolID="165" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="165" Connection="Output" />
+      <Destination ToolID="166" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="166" Connection="Output" />
+      <Destination ToolID="167" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="168" Connection="Join" />
+      <Destination ToolID="169" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="169" Connection="Output" />
+      <Destination ToolID="170" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="170" Connection="Output" />
+      <Destination ToolID="171" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="172" Connection="Join" />
+      <Destination ToolID="173" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="173" Connection="Output" />
+      <Destination ToolID="174" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="173" Connection="Output" />
+      <Destination ToolID="179" Connection="Input8" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="174" Connection="Output" />
+      <Destination ToolID="175" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="174" Connection="Output" />
+      <Destination ToolID="177" Connection="Left" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="176" Connection="Output" />
+      <Destination ToolID="177" Connection="Right" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="180" Connection="True" />
+      <Destination ToolID="137" Connection="Input" />
+    </Connection>
+  </Connections>
+  <Properties>
+    <Memory default="True" />
+    <GlobalRecordLimit value="0" />
+    <TempFiles default="True" />
+    <Annotation on="True" includeToolName="False" />
+    <ConvErrorLimit value="10" />
+    <ConvErrorLimit_Stop value="False" />
+    <CancelOnError value="False" />
+    <DisableBrowse value="False" />
+    <EnablePerformanceProfiling value="False" />
+    <PredictiveToolsCodePage value="1252" />
+    <DisableAllOutput value="False" />
+    <ShowAllMacroMessages value="False" />
+    <ShowConnectionStatusIsOn value="True" />
+    <ShowConnectionStatusOnlyWhenRunning value="True" />
+    <ZoomLevel value="0" />
+    <LayoutType>Horizontal</LayoutType>
+    <Constants>
+      <Constant>
+        <Namespace>User</Namespace>
+        <Name>Grid</Name>
+        <Value>50</Value>
+        <IsNumeric value="True" />
+      </Constant>
+    </Constants>
+    <MetaInfo>
+      <NameIsFileName value="True" />
+      <Name>2024_AoC_ChrisGoodman_Day_10</Name>
+      <Description />
+      <RootToolName />
+      <ToolVersion />
+      <ToolInDb value="False" />
+      <CategoryName />
+      <SearchTags />
+      <Author />
+      <Company />
+      <Copyright />
+      <DescriptionLink actual="" displayed="" />
+      <Example>
+        <Description />
+        <File />
+      </Example>
+      <WorkflowId value="734ad194-6ae6-4c7d-8047-0f5ff5f6dbaa" />
+      <Telemetry>
+        <PreviousWorkflowId value="87a1fb48-643a-466f-bfe2-4dd33a11b4d7" />
+        <OriginWorkflowId value="db86d075-4d47-4345-853b-a67f88dead73" />
+      </Telemetry>
+      <PlatformWorkflowId value="" />
+    </MetaInfo>
+    <Events>
+      <Enabled value="True" />
+    </Events>
+  </Properties>
+</AlteryxDocument>

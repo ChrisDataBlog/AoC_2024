@@ -1,0 +1,1190 @@
+<?xml version="1.0"?>
+<AlteryxDocument yxmdVer="2023.2">
+  <Nodes>
+    <Node ToolID="1">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.MacroInput.MacroInput">
+        <Position x="78" y="78" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <UseFileInput value="False" />
+          <Name>IterationInput</Name>
+          <Abbrev>I</Abbrev>
+          <ShowFieldMap value="False" />
+          <Optional value="False" />
+          <TextInput>
+            <Configuration>
+              <NumRows value="1" />
+              <Fields>
+                <Field name="data" />
+                <Field name="row" />
+                <Field name="column" />
+                <Field name="position" />
+                <Field name="VisitedPos" />
+              </Fields>
+              <Data>
+                <r>
+                  <c>S</c>
+                  <c>4</c>
+                  <c>2</c>
+                  <c>004002</c>
+                  <c />
+                </r>
+              </Data>
+            </Configuration>
+          </TextInput>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>Input</AnnotationText>
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="data" size="1" source="TextInput:" type="String" />
+            <Field name="row" source="TextInput:" type="Byte" />
+            <Field name="column" source="TextInput:" type="Byte" />
+            <Field name="position" size="6" source="TextInput:" type="String" />
+            <Field name="VisitedPos" source="TextInput:" type="Bool" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxMacroInput" />
+    </Node>
+    <Node ToolID="2">
+      <GuiSettings Plugin="AlteryxGuiToolkit.Questions.Tab.Tab">
+        <Position x="0" y="0" width="59" height="59" />
+      </GuiSettings>
+      <Properties>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+    </Node>
+    <Node ToolID="3">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.MacroInput.MacroInput">
+        <Position x="174" y="246" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <UseFileInput value="False" />
+          <Name>Input3</Name>
+          <Abbrev />
+          <ShowFieldMap value="False" />
+          <Optional value="False" />
+          <TextInput>
+            <Configuration>
+              <NumRows value="85" />
+              <Fields>
+                <Field name="data" />
+                <Field name="row" />
+                <Field name="column" />
+                <Field name="position" />
+              </Fields>
+              <Data>
+                <r>
+                  <c>.</c>
+                  <c>2</c>
+                  <c>2</c>
+                  <c>002002</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>2</c>
+                  <c>3</c>
+                  <c>002003</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>2</c>
+                  <c>4</c>
+                  <c>002004</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>2</c>
+                  <c>6</c>
+                  <c>002006</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>2</c>
+                  <c>7</c>
+                  <c>002007</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>2</c>
+                  <c>8</c>
+                  <c>002008</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>2</c>
+                  <c>10</c>
+                  <c>002010</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>2</c>
+                  <c>11</c>
+                  <c>002011</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>2</c>
+                  <c>12</c>
+                  <c>002012</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>2</c>
+                  <c>13</c>
+                  <c>002013</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>2</c>
+                  <c>14</c>
+                  <c>002014</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>3</c>
+                  <c>2</c>
+                  <c>003002</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>3</c>
+                  <c>4</c>
+                  <c>003004</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>3</c>
+                  <c>6</c>
+                  <c>003006</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>3</c>
+                  <c>8</c>
+                  <c>003008</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>3</c>
+                  <c>10</c>
+                  <c>003010</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>3</c>
+                  <c>14</c>
+                  <c>003014</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>4</c>
+                  <c>4</c>
+                  <c>004004</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>4</c>
+                  <c>5</c>
+                  <c>004005</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>4</c>
+                  <c>6</c>
+                  <c>004006</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>4</c>
+                  <c>8</c>
+                  <c>004008</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>4</c>
+                  <c>10</c>
+                  <c>004010</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>4</c>
+                  <c>12</c>
+                  <c>004012</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>4</c>
+                  <c>13</c>
+                  <c>004013</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>4</c>
+                  <c>14</c>
+                  <c>004014</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>5</c>
+                  <c>8</c>
+                  <c>005008</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>5</c>
+                  <c>10</c>
+                  <c>005010</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>5</c>
+                  <c>12</c>
+                  <c>005012</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>6</c>
+                  <c>8</c>
+                  <c>006008</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>6</c>
+                  <c>10</c>
+                  <c>006010</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>6</c>
+                  <c>12</c>
+                  <c>006012</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>6</c>
+                  <c>13</c>
+                  <c>006013</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>6</c>
+                  <c>14</c>
+                  <c>006014</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>7</c>
+                  <c>8</c>
+                  <c>007008</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>7</c>
+                  <c>10</c>
+                  <c>007010</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>7</c>
+                  <c>14</c>
+                  <c>007014</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>8</c>
+                  <c>4</c>
+                  <c>008004</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>8</c>
+                  <c>5</c>
+                  <c>008005</c>
+                </r>
+                <r>
+                  <c>E</c>
+                  <c>8</c>
+                  <c>6</c>
+                  <c>008006</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>8</c>
+                  <c>8</c>
+                  <c>008008</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>8</c>
+                  <c>9</c>
+                  <c>008009</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>8</c>
+                  <c>10</c>
+                  <c>008010</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>8</c>
+                  <c>12</c>
+                  <c>008012</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>8</c>
+                  <c>13</c>
+                  <c>008013</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>8</c>
+                  <c>14</c>
+                  <c>008014</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>9</c>
+                  <c>4</c>
+                  <c>009004</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>9</c>
+                  <c>12</c>
+                  <c>009012</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>10</c>
+                  <c>2</c>
+                  <c>010002</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>10</c>
+                  <c>3</c>
+                  <c>010003</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>10</c>
+                  <c>4</c>
+                  <c>010004</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>10</c>
+                  <c>8</c>
+                  <c>010008</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>10</c>
+                  <c>9</c>
+                  <c>010009</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>10</c>
+                  <c>10</c>
+                  <c>010010</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>10</c>
+                  <c>12</c>
+                  <c>010012</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>10</c>
+                  <c>13</c>
+                  <c>010013</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>10</c>
+                  <c>14</c>
+                  <c>010014</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>11</c>
+                  <c>2</c>
+                  <c>011002</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>11</c>
+                  <c>8</c>
+                  <c>011008</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>11</c>
+                  <c>10</c>
+                  <c>011010</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>11</c>
+                  <c>14</c>
+                  <c>011014</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>12</c>
+                  <c>2</c>
+                  <c>012002</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>12</c>
+                  <c>4</c>
+                  <c>012004</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>12</c>
+                  <c>5</c>
+                  <c>012005</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>12</c>
+                  <c>6</c>
+                  <c>012006</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>12</c>
+                  <c>8</c>
+                  <c>012008</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>12</c>
+                  <c>10</c>
+                  <c>012010</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>12</c>
+                  <c>12</c>
+                  <c>012012</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>12</c>
+                  <c>13</c>
+                  <c>012013</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>12</c>
+                  <c>14</c>
+                  <c>012014</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>13</c>
+                  <c>2</c>
+                  <c>013002</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>13</c>
+                  <c>4</c>
+                  <c>013004</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>13</c>
+                  <c>6</c>
+                  <c>013006</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>13</c>
+                  <c>8</c>
+                  <c>013008</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>13</c>
+                  <c>10</c>
+                  <c>013010</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>13</c>
+                  <c>12</c>
+                  <c>013012</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>14</c>
+                  <c>2</c>
+                  <c>014002</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>14</c>
+                  <c>3</c>
+                  <c>014003</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>14</c>
+                  <c>4</c>
+                  <c>014004</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>14</c>
+                  <c>6</c>
+                  <c>014006</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>14</c>
+                  <c>7</c>
+                  <c>014007</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>14</c>
+                  <c>8</c>
+                  <c>014008</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>14</c>
+                  <c>10</c>
+                  <c>014010</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>14</c>
+                  <c>11</c>
+                  <c>014011</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>14</c>
+                  <c>12</c>
+                  <c>014012</c>
+                </r>
+                <r>
+                  <c>.</c>
+                  <c>14</c>
+                  <c>12</c>
+                  <c>014012</c>
+                </r>
+              </Data>
+            </Configuration>
+          </TextInput>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>Input</AnnotationText>
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="data" size="1" source="TextInput:" type="String" />
+            <Field name="row" source="TextInput:" type="Byte" />
+            <Field name="column" source="TextInput:" type="Byte" />
+            <Field name="position" size="6" source="TextInput:" type="String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxMacroInput" />
+    </Node>
+    <Node ToolID="7">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Join.Join">
+        <Position x="390" y="174" />
+      </GuiSettings>
+      <Properties>
+        <Configuration joinByRecordPos="False">
+          <JoinInfo connection="Left">
+            <Field field="neighbour_position" />
+          </JoinInfo>
+          <JoinInfo connection="Right">
+            <Field field="position" />
+          </JoinInfo>
+          <SelectConfiguration>
+            <Configuration outputConnection="Join">
+              <OrderChanged value="False" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="Left_VisitedPos" selected="True" input="Left_" type="WString" size="16384" />
+                <SelectField field="Right_data" selected="True" rename="Right_data" input="Right_" />
+                <SelectField field="Right_row" selected="True" rename="Right_row" input="Right_" />
+                <SelectField field="Right_column" selected="True" rename="Right_column" input="Right_" />
+                <SelectField field="Right_position" selected="True" rename="Right_position" input="Right_" />
+                <SelectField field="Right_neighbour_position" selected="True" rename="Right_neighbour_position" input="Right_" />
+                <SelectField field="*Unknown" selected="True" />
+              </SelectFields>
+            </Configuration>
+          </SelectConfiguration>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Left">
+          <RecordInfo>
+            <Field name="data" size="1" source="TextInput:" type="String" />
+            <Field name="row" source="TextInput:" type="Byte" />
+            <Field name="column" source="TextInput:" type="Byte" />
+            <Field name="position" size="6" source="TextInput:" type="String" />
+            <Field name="VisitedPos" size="1073741823" source="TextInput:" type="V_WString" />
+            <Field name="dir" size="1" source="TextInput:" type="String" />
+            <Field name="x" source="TextInput:" type="Int16" />
+            <Field name="y" source="TextInput:" type="Int16" />
+            <Field name="neighbour_position" size="1073741823" source="Formula: padleft(tostring([row]+[x]),3,&quot;0&quot;)+padleft(tostring([column]+[y]),3,&quot;0&quot;)" type="V_WString" />
+          </RecordInfo>
+          <SortInfo noProgress="True">
+            <Field field="neighbour_position" />
+          </SortInfo>
+        </MetaInfo>
+        <MetaInfo connection="Join">
+          <RecordInfo>
+            <Field name="data" size="1" source="TextInput:" type="String" />
+            <Field name="row" source="TextInput:" type="Byte" />
+            <Field name="column" source="TextInput:" type="Byte" />
+            <Field name="position" size="6" source="TextInput:" type="String" />
+            <Field name="VisitedPos" size="16384" source="TextInput:" type="WString" />
+            <Field name="dir" size="1" source="TextInput:" type="String" />
+            <Field name="x" source="TextInput:" type="Int16" />
+            <Field name="y" source="TextInput:" type="Int16" />
+            <Field name="neighbour_position" size="1073741823" source="Formula: padleft(tostring([row]+[x]),3,&quot;0&quot;)+padleft(tostring([column]+[y]),3,&quot;0&quot;)" type="V_WString" />
+            <Field name="Right_data" size="1" source="TextInput:" type="String" />
+            <Field name="Right_row" source="TextInput:" type="Byte" />
+            <Field name="Right_column" source="TextInput:" type="Byte" />
+            <Field name="Right_position" size="6" source="TextInput:" type="String" />
+          </RecordInfo>
+          <SortInfo>
+            <Field field="neighbour_position" order="" />
+          </SortInfo>
+        </MetaInfo>
+        <MetaInfo connection="Right">
+          <RecordInfo>
+            <Field name="data" size="1" source="TextInput:" type="String" />
+            <Field name="row" source="TextInput:" type="Byte" />
+            <Field name="column" source="TextInput:" type="Byte" />
+            <Field name="position" size="6" source="TextInput:" type="String" />
+          </RecordInfo>
+          <SortInfo noProgress="True">
+            <Field field="position" />
+          </SortInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxJoin" />
+    </Node>
+    <Node ToolID="8">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="522" y="174" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="[VisitedPos]+&quot;,&quot;+[position]" field="VisitedPos" size="16384" type="WString" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText><![CDATA[VisitedPos = [VisitedPos]+","+[position]
+]]></DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="data" size="1" source="TextInput:" type="String" />
+            <Field name="row" source="TextInput:" type="Byte" />
+            <Field name="column" source="TextInput:" type="Byte" />
+            <Field name="position" size="6" source="TextInput:" type="String" />
+            <Field name="VisitedPos" size="16384" source="Formula: [VisitedPos]+&quot;,&quot;+[position]" type="WString" />
+            <Field name="dir" size="1" source="TextInput:" type="String" />
+            <Field name="x" source="TextInput:" type="Int16" />
+            <Field name="y" source="TextInput:" type="Int16" />
+            <Field name="neighbour_position" size="1073741823" source="Formula: padleft(tostring([row]+[x]),3,&quot;0&quot;)+padleft(tostring([column]+[y]),3,&quot;0&quot;)" type="V_WString" />
+            <Field name="Right_data" size="1" source="TextInput:" type="String" />
+            <Field name="Right_row" source="TextInput:" type="Byte" />
+            <Field name="Right_column" source="TextInput:" type="Byte" />
+            <Field name="Right_position" size="6" source="TextInput:" type="String" />
+          </RecordInfo>
+          <SortInfo>
+            <Field field="neighbour_position" order="" />
+          </SortInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="9">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.MacroOutput.MacroOutput">
+        <Position x="1062" y="234" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Name>Output9</Name>
+          <Abbrev />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>Output</AnnotationText>
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxMacroOutput" />
+    </Node>
+    <Node ToolID="10">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+        <Position x="630" y="174" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Expression>!contains([VisitedPos],[neighbour_position])</Expression>
+          <Mode>Custom</Mode>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>!contains([VisitedPos],[neighbour_position])</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="True">
+          <RecordInfo>
+            <Field name="data" size="1" source="TextInput:" type="String" />
+            <Field name="row" source="TextInput:" type="Byte" />
+            <Field name="column" source="TextInput:" type="Byte" />
+            <Field name="position" size="6" source="TextInput:" type="String" />
+            <Field name="VisitedPos" size="16384" source="Formula: [VisitedPos]+&quot;,&quot;+[position]" type="WString" />
+            <Field name="dir" size="1" source="TextInput:" type="String" />
+            <Field name="x" source="TextInput:" type="Int16" />
+            <Field name="y" source="TextInput:" type="Int16" />
+            <Field name="neighbour_position" size="1073741823" source="Formula: padleft(tostring([row]+[x]),3,&quot;0&quot;)+padleft(tostring([column]+[y]),3,&quot;0&quot;)" type="V_WString" />
+            <Field name="Right_data" size="1" source="TextInput:" type="String" />
+            <Field name="Right_row" source="TextInput:" type="Byte" />
+            <Field name="Right_column" source="TextInput:" type="Byte" />
+            <Field name="Right_position" size="6" source="TextInput:" type="String" />
+          </RecordInfo>
+          <SortInfo>
+            <Field field="neighbour_position" order="" />
+          </SortInfo>
+        </MetaInfo>
+        <MetaInfo connection="False">
+          <RecordInfo>
+            <Field name="data" size="1" source="TextInput:" type="String" />
+            <Field name="row" source="TextInput:" type="Byte" />
+            <Field name="column" source="TextInput:" type="Byte" />
+            <Field name="position" size="6" source="TextInput:" type="String" />
+            <Field name="VisitedPos" size="16384" source="Formula: [VisitedPos]+&quot;,&quot;+[position]" type="WString" />
+            <Field name="dir" size="1" source="TextInput:" type="String" />
+            <Field name="x" source="TextInput:" type="Int16" />
+            <Field name="y" source="TextInput:" type="Int16" />
+            <Field name="neighbour_position" size="1073741823" source="Formula: padleft(tostring([row]+[x]),3,&quot;0&quot;)+padleft(tostring([column]+[y]),3,&quot;0&quot;)" type="V_WString" />
+            <Field name="Right_data" size="1" source="TextInput:" type="String" />
+            <Field name="Right_row" source="TextInput:" type="Byte" />
+            <Field name="Right_column" source="TextInput:" type="Byte" />
+            <Field name="Right_position" size="6" source="TextInput:" type="String" />
+          </RecordInfo>
+          <SortInfo>
+            <Field field="neighbour_position" order="" />
+          </SortInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+    </Node>
+    <Node ToolID="11">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="774" y="150" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="True" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="data" selected="False" />
+            <SelectField field="row" selected="False" />
+            <SelectField field="column" selected="False" />
+            <SelectField field="position" selected="False" />
+            <SelectField field="dir" selected="False" />
+            <SelectField field="x" selected="False" />
+            <SelectField field="y" selected="False" />
+            <SelectField field="neighbour_position" selected="False" />
+            <SelectField field="Right_data" selected="True" rename="data" />
+            <SelectField field="Right_row" selected="True" rename="row" />
+            <SelectField field="Right_column" selected="True" rename="column" />
+            <SelectField field="Right_position" selected="True" rename="position" />
+            <SelectField field="VisitedPos" selected="True" />
+            <SelectField field="*Unknown" selected="False" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="data" size="1" source="TextInput:" type="String" />
+            <Field name="row" source="TextInput:" type="Byte" />
+            <Field name="column" source="TextInput:" type="Byte" />
+            <Field name="position" size="6" source="TextInput:" type="String" />
+            <Field name="VisitedPos" size="16384" source="Formula: [VisitedPos]+&quot;,&quot;+[position]" type="WString" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="12">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.TextInput.TextInput">
+        <Position x="78" y="150" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <NumRows value="4" />
+          <Fields>
+            <Field name="dir" />
+            <Field name="x" />
+            <Field name="y" />
+          </Fields>
+          <Data>
+            <r>
+              <c>^</c>
+              <c>0</c>
+              <c>-1</c>
+            </r>
+            <r>
+              <c>V</c>
+              <c>0</c>
+              <c>1</c>
+            </r>
+            <r>
+              <c>&gt;</c>
+              <c>+1</c>
+              <c>0</c>
+            </r>
+            <r>
+              <c>&lt;</c>
+              <c>-1</c>
+              <c>0</c>
+            </r>
+          </Data>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="dir" size="1" source="TextInput:" type="String" />
+            <Field name="x" source="TextInput:" type="Int16" />
+            <Field name="y" source="TextInput:" type="Int16" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxTextInput" />
+    </Node>
+    <Node ToolID="13">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AppendFields.AppendFields">
+        <Position x="186" y="90" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <CartesianMode>Error</CartesianMode>
+          <SelectConfiguration>
+            <Configuration outputConnection="Output">
+              <OrderChanged value="False" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="Target_VisitedPos" selected="True" input="Target_" type="V_WString" size="2147483647" />
+                <SelectField field="*Unknown" selected="True" />
+              </SelectFields>
+            </Configuration>
+          </SelectConfiguration>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="data" size="1" source="TextInput:" type="String" />
+            <Field name="row" source="TextInput:" type="Byte" />
+            <Field name="column" source="TextInput:" type="Byte" />
+            <Field name="position" size="6" source="TextInput:" type="String" />
+            <Field name="VisitedPos" size="1073741823" source="TextInput:" type="V_WString" />
+            <Field name="dir" size="1" source="TextInput:" type="String" />
+            <Field name="x" source="TextInput:" type="Int16" />
+            <Field name="y" source="TextInput:" type="Int16" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxAppendFields" />
+    </Node>
+    <Node ToolID="14">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="294" y="150" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="padleft(tostring([row]+[x]),3,&quot;0&quot;)+padleft(tostring([column]+[y]),3,&quot;0&quot;)" field="neighbour_position" size="1073741823" type="V_WString" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>neighbour_position = padleft(tostring([row]+[x]),3,"0")+padleft(tostring([column...</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="data" size="1" source="TextInput:" type="String" />
+            <Field name="row" source="TextInput:" type="Byte" />
+            <Field name="column" source="TextInput:" type="Byte" />
+            <Field name="position" size="6" source="TextInput:" type="String" />
+            <Field name="VisitedPos" size="1073741823" source="TextInput:" type="V_WString" />
+            <Field name="dir" size="1" source="TextInput:" type="String" />
+            <Field name="x" source="TextInput:" type="Int16" />
+            <Field name="y" source="TextInput:" type="Int16" />
+            <Field name="neighbour_position" size="1073741823" source="Formula: padleft(tostring([row]+[x]),3,&quot;0&quot;)+padleft(tostring([column]+[y]),3,&quot;0&quot;)" type="V_WString" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="15">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="930" y="234" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="[Engine.IterationNumber]+1" field="Iteration" size="8" type="Int64" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText><![CDATA[Iteration = [Engine.IterationNumber]+1
+]]></DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="data" size="1" source="TextInput:" type="String" />
+            <Field name="row" source="TextInput:" type="Byte" />
+            <Field name="column" source="TextInput:" type="Byte" />
+            <Field name="position" size="6" source="TextInput:" type="String" />
+            <Field name="VisitedPos" size="16384" source="Formula: [VisitedPos]+&quot;,&quot;+[position]" type="WString" />
+            <Field name="Iteration" source="Formula: [Engine.IterationNumber]+1" type="Int64" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="16">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.MacroOutput.MacroOutput">
+        <Position x="906" y="66" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Name>IterationOutput</Name>
+          <Abbrev>I</Abbrev>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>Output</AnnotationText>
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxMacroOutput" />
+    </Node>
+  </Nodes>
+  <Connections>
+    <Connection>
+      <Origin ToolID="1" Connection="Output" />
+      <Destination ToolID="13" Connection="Targets" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="12" Connection="Output" />
+      <Destination ToolID="13" Connection="Source" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="3" Connection="Output" />
+      <Destination ToolID="7" Connection="Right" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="14" Connection="Output" />
+      <Destination ToolID="7" Connection="Left" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="7" Connection="Join" />
+      <Destination ToolID="8" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="8" Connection="Output" />
+      <Destination ToolID="10" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="10" Connection="True" />
+      <Destination ToolID="11" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="11" Connection="Output" />
+      <Destination ToolID="15" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="11" Connection="Output" />
+      <Destination ToolID="16" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="13" Connection="Output" />
+      <Destination ToolID="14" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="15" Connection="Output" />
+      <Destination ToolID="9" Connection="Input" />
+    </Connection>
+  </Connections>
+  <Properties>
+    <Memory default="True" />
+    <GlobalRecordLimit value="0" />
+    <TempFiles default="True" />
+    <Annotation on="True" includeToolName="False" />
+    <ConvErrorLimit value="10" />
+    <ConvErrorLimit_Stop value="False" />
+    <CancelOnError value="False" />
+    <DisableBrowse value="False" />
+    <EnablePerformanceProfiling value="False" />
+    <PredictiveToolsCodePage value="1252" />
+    <DisableAllOutput value="False" />
+    <ShowAllMacroMessages value="False" />
+    <ShowConnectionStatusIsOn value="True" />
+    <ShowConnectionStatusOnlyWhenRunning value="True" />
+    <ZoomLevel value="0" />
+    <LayoutType>Horizontal</LayoutType>
+    <Constants>
+      <Constant>
+        <Namespace>Question</Namespace>
+        <Name>Macro Output (9)</Name>
+        <Value />
+        <IsNumeric value="False" />
+      </Constant>
+      <Constant>
+        <Namespace>Question</Namespace>
+        <Name>Macro Output (16)</Name>
+        <Value />
+        <IsNumeric value="False" />
+      </Constant>
+    </Constants>
+    <MetaInfo>
+      <NameIsFileName value="True" />
+      <Name>Day20Iteration</Name>
+      <Description />
+      <RootToolName />
+      <ToolVersion />
+      <ToolInDb value="False" />
+      <CategoryName />
+      <SearchTags />
+      <Author />
+      <Company />
+      <Copyright />
+      <DescriptionLink actual="" displayed="" />
+      <Example>
+        <Description />
+        <File />
+      </Example>
+      <WorkflowId value="935cc510-2550-4322-8687-4d002f120053" />
+      <Telemetry>
+        <PreviousWorkflowId value="404ad3a8-4701-4f24-9497-02d947263a8e" />
+        <OriginWorkflowId value="404ad3a8-4701-4f24-9497-02d947263a8e" />
+      </Telemetry>
+      <PlatformWorkflowId value="" />
+    </MetaInfo>
+    <Events>
+      <Enabled value="False" />
+    </Events>
+    <RuntimeProperties>
+      <Actions />
+      <Questions>
+        <Question>
+          <Type>Tab</Type>
+          <Description>Questions</Description>
+          <Name>Tab (2)</Name>
+          <ToolId value="2" />
+          <Questions>
+            <Question>
+              <Type>MacroInput</Type>
+              <Description />
+              <Name>Macro Input (1)</Name>
+              <ToolId value="1" />
+            </Question>
+            <Question>
+              <Type>MacroInput</Type>
+              <Description />
+              <Name>Macro Input (3)</Name>
+              <ToolId value="3" />
+            </Question>
+            <Question>
+              <Type>MacroOutput</Type>
+              <Description>Macro Output (9)</Description>
+              <Name>Macro Output (9)</Name>
+              <ToolId value="9" />
+            </Question>
+            <Question>
+              <Type>MacroOutput</Type>
+              <Description>Macro Output (16)</Description>
+              <Name>Macro Output (16)</Name>
+              <ToolId value="16" />
+            </Question>
+          </Questions>
+        </Question>
+      </Questions>
+      <ModuleType>Macro</ModuleType>
+      <MacroCustomHelp value="False" />
+      <MacroDynamicOutputFields value="False" />
+      <MacroImageStd value="39" />
+      <MacroInputs />
+      <MacroOutputs />
+      <IterativeMacro>
+        <Input>IterationInput</Input>
+        <Output>IterationOutput</Output>
+        <IterationLimit value="10000" />
+        <LimitBehavior>Error</LimitBehavior>
+        <OutputMode>AutoByName</OutputMode>
+      </IterativeMacro>
+      <Wiz_CustomHelp value="False" />
+      <Wiz_CustomGraphic value="False" />
+      <Wiz_ShowOutput value="True" />
+      <Wiz_OpenOutputTools>
+        <Tool ToolId="9" Selected="True" />
+        <Tool ToolId="16" Selected="True" />
+      </Wiz_OpenOutputTools>
+      <Wiz_OutputMessage />
+      <Wiz_NoOutputFilesMessage />
+      <Wiz_ChainRunWizard />
+    </RuntimeProperties>
+  </Properties>
+</AlteryxDocument>

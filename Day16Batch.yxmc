@@ -1,0 +1,2055 @@
+<?xml version="1.0"?>
+<AlteryxDocument yxmdVer="2023.2">
+  <Nodes>
+    <Node ToolID="2">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.MacroInput.MacroInput">
+        <Position x="66" y="354" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <UseFileInput value="False" />
+          <Name>Input2</Name>
+          <Abbrev />
+          <ShowFieldMap value="False" />
+          <Optional value="False" />
+          <TextInput>
+            <Configuration>
+              <NumRows value="289" />
+              <Fields>
+                <Field name="ID" />
+                <Field name="data" />
+              </Fields>
+              <Data>
+                <r>
+                  <c>1</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>2</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>3</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>4</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>5</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>6</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>7</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>8</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>9</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>10</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>11</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>12</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>13</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>14</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>15</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>16</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>17</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>18</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>19</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>20</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>21</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>22</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>23</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>24</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>25</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>26</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>27</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>28</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>29</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>30</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>31</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>32</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>33</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>34</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>35</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>36</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>37</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>38</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>39</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>40</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>41</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>42</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>43</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>44</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>45</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>46</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>47</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>48</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>49</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>50</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>51</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>52</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>53</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>54</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>55</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>56</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>57</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>58</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>59</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>60</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>61</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>62</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>63</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>64</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>65</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>66</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>67</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>68</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>69</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>70</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>71</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>72</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>73</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>74</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>75</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>76</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>77</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>78</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>79</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>80</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>81</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>82</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>83</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>84</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>85</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>86</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>87</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>88</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>89</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>90</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>91</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>92</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>93</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>94</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>95</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>96</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>97</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>98</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>99</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>100</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>101</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>102</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>103</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>104</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>105</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>106</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>107</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>108</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>109</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>110</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>111</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>112</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>113</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>114</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>115</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>116</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>117</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>118</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>119</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>120</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>121</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>122</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>123</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>124</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>125</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>126</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>127</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>128</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>129</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>130</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>131</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>132</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>133</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>134</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>135</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>136</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>137</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>138</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>139</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>140</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>141</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>142</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>143</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>144</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>145</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>146</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>147</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>148</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>149</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>150</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>151</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>152</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>153</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>154</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>155</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>156</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>157</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>158</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>159</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>160</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>161</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>162</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>163</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>164</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>165</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>166</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>167</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>168</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>169</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>170</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>171</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>172</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>173</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>174</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>175</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>176</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>177</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>178</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>179</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>180</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>181</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>182</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>183</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>184</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>185</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>186</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>187</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>188</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>189</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>190</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>191</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>192</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>193</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>194</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>195</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>196</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>197</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>198</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>199</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>200</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>201</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>202</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>203</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>204</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>205</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>206</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>207</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>208</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>209</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>210</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>211</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>212</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>213</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>214</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>215</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>216</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>217</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>218</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>219</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>220</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>221</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>222</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>223</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>224</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>225</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>226</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>227</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>228</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>229</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>230</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>231</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>232</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>233</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>234</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>235</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>236</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>237</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>238</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>239</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>240</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>241</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>242</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>243</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>244</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>245</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>246</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>247</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>248</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>249</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>250</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>251</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>252</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>253</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>254</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>255</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>256</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>257</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>258</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>259</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>260</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>261</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>262</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>263</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>264</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>265</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>266</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>267</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>268</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>269</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>270</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>271</c>
+                  <c>.</c>
+                </r>
+                <r>
+                  <c>272</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>273</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>274</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>275</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>276</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>277</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>278</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>279</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>280</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>281</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>282</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>283</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>284</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>285</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>286</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>287</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>288</c>
+                  <c>#</c>
+                </r>
+                <r>
+                  <c>289</c>
+                  <c>#</c>
+                </r>
+              </Data>
+            </Configuration>
+          </TextInput>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>Input</AnnotationText>
+          <DefaultAnnotationText />
+          <Left value="True" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="ID" source="TextInput:" type="Int16" />
+            <Field name="data" size="1" source="TextInput:" type="String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxMacroInput" />
+    </Node>
+    <Node ToolID="3">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="270" y="54" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="[CurrentPos]+1" field="NextPos" size="2" type="Int16" />
+            <FormulaField expression="IF [Dir] IN (&quot;^&quot;,&quot;&lt;&quot;,&quot;V&quot;) THEN [CountDirChanges]+1 ELSE [CountDirChanges] ENDIF" field="CountDirChanges" size="1" type="Byte" />
+            <FormulaField expression="&quot;&gt;&quot;" field="Dir" size="1" type="String" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="2">
+          <Name />
+          <DefaultAnnotationText>NextPos = [CurrentPos]+1
+CountDirChanges = IF [Dir] IN ("^","&lt;","V") THEN [Count...</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="FinishPos" source="TextInput:" type="Byte" />
+            <Field name="CurrentPos" source="TextInput:" type="Int16" />
+            <Field name="Dir" size="1" source="Formula: &quot;&gt;&quot;" type="String" />
+            <Field name="VisitedPos" size="16384" source="TextInput:" type="String" />
+            <Field name="ID" source="TextInput:" type="Int16" />
+            <Field name="data" size="1" source="TextInput:" type="String" />
+            <Field name="Length" source="TextInput:" type="Byte" />
+            <Field name="CountDirChanges" source="Formula: IF [Dir] IN (&quot;^&quot;,&quot;&lt;&quot;,&quot;V&quot;) THEN [CountDirChanges]+1 ELSE [CountDirChanges] ENDIF" type="Byte" />
+            <Field name="NextPos" source="Formula: [CurrentPos]+1" type="Int16" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="4">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="270" y="126" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="[CurrentPos]-[Length]" field="NextPos" size="2" type="Int16" />
+            <FormulaField expression="IF [Dir] IN (&quot;&gt;&quot;,&quot;&lt;&quot;,&quot;V&quot;) THEN [CountDirChanges]+1 ELSE [CountDirChanges] ENDIF" field="CountDirChanges" size="1" type="Byte" />
+            <FormulaField expression="&quot;^&quot;" field="Dir" size="1" type="String" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="2">
+          <Name />
+          <DefaultAnnotationText>NextPos = [CurrentPos]-[Length]
+CountDirChanges = IF [Dir] IN ("&gt;","&lt;","V") THEN...</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="FinishPos" source="TextInput:" type="Byte" />
+            <Field name="CurrentPos" source="TextInput:" type="Int16" />
+            <Field name="Dir" size="1" source="Formula: &quot;^&quot;" type="String" />
+            <Field name="VisitedPos" size="16384" source="TextInput:" type="String" />
+            <Field name="ID" source="TextInput:" type="Int16" />
+            <Field name="data" size="1" source="TextInput:" type="String" />
+            <Field name="Length" source="TextInput:" type="Byte" />
+            <Field name="CountDirChanges" source="Formula: IF [Dir] IN (&quot;&gt;&quot;,&quot;&lt;&quot;,&quot;V&quot;) THEN [CountDirChanges]+1 ELSE [CountDirChanges] ENDIF" type="Byte" />
+            <Field name="NextPos" source="Formula: [CurrentPos]-[Length]" type="Int16" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="5">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="270" y="198" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="[CurrentPos]+[Length]" field="NextPos" size="2" type="Int16" />
+            <FormulaField expression="IF [Dir] IN (&quot;&gt;&quot;,&quot;&lt;&quot;,&quot;^&quot;) THEN [CountDirChanges]+1 ELSE [CountDirChanges] ENDIF" field="CountDirChanges" size="1" type="Byte" />
+            <FormulaField expression="&quot;V&quot;" field="Dir" size="1" type="String" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="2">
+          <Name />
+          <DefaultAnnotationText>NextPos = [CurrentPos]+[Length]
+CountDirChanges = IF [Dir] IN ("&gt;","&lt;","^") THEN...</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="FinishPos" source="TextInput:" type="Byte" />
+            <Field name="CurrentPos" source="TextInput:" type="Int16" />
+            <Field name="Dir" size="1" source="Formula: &quot;V&quot;" type="String" />
+            <Field name="VisitedPos" size="16384" source="TextInput:" type="String" />
+            <Field name="ID" source="TextInput:" type="Int16" />
+            <Field name="data" size="1" source="TextInput:" type="String" />
+            <Field name="Length" source="TextInput:" type="Byte" />
+            <Field name="CountDirChanges" source="Formula: IF [Dir] IN (&quot;&gt;&quot;,&quot;&lt;&quot;,&quot;^&quot;) THEN [CountDirChanges]+1 ELSE [CountDirChanges] ENDIF" type="Byte" />
+            <Field name="NextPos" source="Formula: [CurrentPos]+[Length]" type="Int16" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="7">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="270" y="270" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="[CurrentPos]-1" field="NextPos" size="2" type="Int16" />
+            <FormulaField expression="IF [Dir] IN (&quot;&gt;&quot;,&quot;V&quot;,&quot;^&quot;) THEN [CountDirChanges]+1 ELSE [CountDirChanges] ENDIF" field="CountDirChanges" size="1" type="Byte" />
+            <FormulaField expression="&quot;&lt;&quot;" field="Dir" size="1" type="String" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="2">
+          <Name />
+          <DefaultAnnotationText>NextPos = [CurrentPos]-1
+CountDirChanges = IF [Dir] IN ("&gt;","V","^") THEN [Count...</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="FinishPos" source="TextInput:" type="Byte" />
+            <Field name="CurrentPos" source="TextInput:" type="Int16" />
+            <Field name="Dir" size="1" source="Formula: &quot;&lt;&quot;" type="String" />
+            <Field name="VisitedPos" size="16384" source="TextInput:" type="String" />
+            <Field name="ID" source="TextInput:" type="Int16" />
+            <Field name="data" size="1" source="TextInput:" type="String" />
+            <Field name="Length" source="TextInput:" type="Byte" />
+            <Field name="CountDirChanges" source="Formula: IF [Dir] IN (&quot;&gt;&quot;,&quot;V&quot;,&quot;^&quot;) THEN [CountDirChanges]+1 ELSE [CountDirChanges] ENDIF" type="Byte" />
+            <Field name="NextPos" source="Formula: [CurrentPos]-1" type="Int16" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="8">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Union.Union">
+        <Position x="366" y="150" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <ByName_ErrorMode>Warning</ByName_ErrorMode>
+          <ByName_OutputMode>All</ByName_OutputMode>
+          <Mode>ByName</Mode>
+          <SetOutputOrder value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="FinishPos" source="TextInput:" type="Byte" />
+            <Field name="CurrentPos" source="TextInput:" type="Int16" />
+            <Field name="Dir" size="1" source="Formula: (Multiple Sources)" type="String" />
+            <Field name="VisitedPos" size="16384" source="TextInput:" type="String" />
+            <Field name="ID" source="TextInput:" type="Int16" />
+            <Field name="data" size="1" source="TextInput:" type="String" />
+            <Field name="Length" source="TextInput:" type="Byte" />
+            <Field name="CountDirChanges" source="Formula: (Multiple Sources)" type="Byte" />
+            <Field name="NextPos" source="Formula: (Multiple Sources)" type="Int16" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxUnion" />
+    </Node>
+    <Node ToolID="9">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Join.Join">
+        <Position x="462" y="162" />
+      </GuiSettings>
+      <Properties>
+        <Configuration joinByRecordPos="False">
+          <JoinInfo connection="Left">
+            <Field field="NextPos" />
+          </JoinInfo>
+          <JoinInfo connection="Right">
+            <Field field="ID" />
+          </JoinInfo>
+          <SelectConfiguration>
+            <Configuration outputConnection="Join">
+              <OrderChanged value="False" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="Right_ID" selected="True" rename="Right_ID" input="Right_" />
+                <SelectField field="Right_data" selected="True" rename="Right_data" input="Right_" />
+                <SelectField field="Right_FinishPos" selected="True" rename="Right_FinishPos" input="Right_" />
+                <SelectField field="Right_CurrentPos" selected="True" rename="Right_CurrentPos" input="Right_" />
+                <SelectField field="Right_Dir" selected="True" rename="Right_Dir" input="Right_" />
+                <SelectField field="Right_VisitedPos" selected="True" rename="Right_VisitedPos" input="Right_" />
+                <SelectField field="Right_Length" selected="True" rename="Right_Length" input="Right_" />
+                <SelectField field="Right_CountDirChanges" selected="True" rename="Right_CountDirChanges" input="Right_" />
+                <SelectField field="Right_RecordID" selected="True" rename="Right_RecordID" input="Right_" />
+                <SelectField field="*Unknown" selected="True" />
+              </SelectFields>
+            </Configuration>
+          </SelectConfiguration>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Left">
+          <RecordInfo>
+            <Field name="FinishPos" source="TextInput:" type="Byte" />
+            <Field name="CurrentPos" source="TextInput:" type="Int16" />
+            <Field name="Dir" size="1" source="Formula: (Multiple Sources)" type="String" />
+            <Field name="VisitedPos" size="16384" source="TextInput:" type="String" />
+            <Field name="ID" source="TextInput:" type="Int16" />
+            <Field name="data" size="1" source="TextInput:" type="String" />
+            <Field name="Length" source="TextInput:" type="Byte" />
+            <Field name="CountDirChanges" source="Formula: (Multiple Sources)" type="Byte" />
+            <Field name="NextPos" source="Formula: (Multiple Sources)" type="Int16" />
+          </RecordInfo>
+          <SortInfo noProgress="True">
+            <Field field="NextPos" />
+          </SortInfo>
+        </MetaInfo>
+        <MetaInfo connection="Join">
+          <RecordInfo>
+            <Field name="FinishPos" source="TextInput:" type="Byte" />
+            <Field name="CurrentPos" source="TextInput:" type="Int16" />
+            <Field name="Dir" size="1" source="Formula: (Multiple Sources)" type="String" />
+            <Field name="VisitedPos" size="16384" source="TextInput:" type="String" />
+            <Field name="ID" source="TextInput:" type="Int16" />
+            <Field name="data" size="1" source="TextInput:" type="String" />
+            <Field name="Length" source="TextInput:" type="Byte" />
+            <Field name="CountDirChanges" source="Formula: (Multiple Sources)" type="Byte" />
+            <Field name="NextPos" source="Formula: (Multiple Sources)" type="Int16" />
+            <Field name="Right_ID" source="TextInput:" type="Int16" />
+            <Field name="Right_data" size="1" source="TextInput:" type="String" />
+          </RecordInfo>
+          <SortInfo>
+            <Field field="NextPos" order="" />
+          </SortInfo>
+        </MetaInfo>
+        <MetaInfo connection="Right">
+          <RecordInfo>
+            <Field name="ID" source="TextInput:" type="Int16" />
+            <Field name="data" size="1" source="TextInput:" type="String" />
+          </RecordInfo>
+          <SortInfo noProgress="True">
+            <Field field="ID" />
+          </SortInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxJoin" />
+    </Node>
+    <Node ToolID="10">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+        <Position x="558" y="162" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Expression>[Right_Data] != "#"</Expression>
+          <Mode>Custom</Mode>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>[Right_Data] != "#"</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="True">
+          <RecordInfo>
+            <Field name="FinishPos" source="TextInput:" type="Byte" />
+            <Field name="CurrentPos" source="TextInput:" type="Int16" />
+            <Field name="Dir" size="1" source="Formula: (Multiple Sources)" type="String" />
+            <Field name="VisitedPos" size="16384" source="TextInput:" type="String" />
+            <Field name="ID" source="TextInput:" type="Int16" />
+            <Field name="data" size="1" source="TextInput:" type="String" />
+            <Field name="Length" source="TextInput:" type="Byte" />
+            <Field name="CountDirChanges" source="Formula: (Multiple Sources)" type="Byte" />
+            <Field name="NextPos" source="Formula: (Multiple Sources)" type="Int16" />
+            <Field name="Right_ID" source="TextInput:" type="Int16" />
+            <Field name="Right_data" size="1" source="TextInput:" type="String" />
+          </RecordInfo>
+          <SortInfo>
+            <Field field="NextPos" order="" />
+          </SortInfo>
+        </MetaInfo>
+        <MetaInfo connection="False">
+          <RecordInfo>
+            <Field name="FinishPos" source="TextInput:" type="Byte" />
+            <Field name="CurrentPos" source="TextInput:" type="Int16" />
+            <Field name="Dir" size="1" source="Formula: (Multiple Sources)" type="String" />
+            <Field name="VisitedPos" size="16384" source="TextInput:" type="String" />
+            <Field name="ID" source="TextInput:" type="Int16" />
+            <Field name="data" size="1" source="TextInput:" type="String" />
+            <Field name="Length" source="TextInput:" type="Byte" />
+            <Field name="CountDirChanges" source="Formula: (Multiple Sources)" type="Byte" />
+            <Field name="NextPos" source="Formula: (Multiple Sources)" type="Int16" />
+            <Field name="Right_ID" source="TextInput:" type="Int16" />
+            <Field name="Right_data" size="1" source="TextInput:" type="String" />
+          </RecordInfo>
+          <SortInfo>
+            <Field field="NextPos" order="" />
+          </SortInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+    </Node>
+    <Node ToolID="11">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="750" y="150" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="[VisitedPos]+padleft(tostring([NextPos]),3,&quot;0&quot;)+&quot;,&quot;" field="VisitedPos" size="16384" type="String" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText><![CDATA[VisitedPos = [VisitedPos]+padleft(tostring([NextPos]),3,"0")+","
+]]></DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="FinishPos" source="TextInput:" type="Byte" />
+            <Field name="CurrentPos" source="TextInput:" type="Int16" />
+            <Field name="Dir" size="1" source="Formula: (Multiple Sources)" type="String" />
+            <Field name="VisitedPos" size="16384" source="Formula: [VisitedPos]+padleft(tostring([NextPos]),3,&quot;0&quot;)+&quot;,&quot;" type="String" />
+            <Field name="ID" source="TextInput:" type="Int16" />
+            <Field name="data" size="1" source="TextInput:" type="String" />
+            <Field name="Length" source="TextInput:" type="Byte" />
+            <Field name="CountDirChanges" source="Formula: (Multiple Sources)" type="Byte" />
+            <Field name="NextPos" source="Formula: (Multiple Sources)" type="Int16" />
+            <Field name="Right_ID" source="TextInput:" type="Int16" />
+            <Field name="Right_data" size="1" source="TextInput:" type="String" />
+          </RecordInfo>
+          <SortInfo>
+            <Field field="NextPos" order="" />
+          </SortInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="12">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="198" y="354" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="ID" selected="True" />
+            <SelectField field="data" selected="True" />
+            <SelectField field="VisitedPos" selected="False" size="16384" />
+            <SelectField field="*Unknown" selected="False" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="ID" source="TextInput:" type="Int16" />
+            <Field name="data" size="1" source="TextInput:" type="String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="13">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="846" y="150" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="True" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="FinishPos" selected="True" />
+            <SelectField field="NextPos" selected="True" rename="CurrentPos" />
+            <SelectField field="CurrentPos" selected="False" />
+            <SelectField field="Dir" selected="True" />
+            <SelectField field="VisitedPos" selected="True" />
+            <SelectField field="ID" selected="False" />
+            <SelectField field="data" selected="False" />
+            <SelectField field="Length" selected="True" />
+            <SelectField field="CountDirChanges" selected="True" />
+            <SelectField field="Right_FinishPos" selected="False" />
+            <SelectField field="Right_CurrentPos" selected="False" />
+            <SelectField field="Right_Dir" selected="False" />
+            <SelectField field="Right_VisitedPos" selected="False" />
+            <SelectField field="Right_ID" selected="True" rename="ID" />
+            <SelectField field="Right_data" selected="True" rename="data" />
+            <SelectField field="Right_Length" selected="False" />
+            <SelectField field="Right_CountDirChanges" selected="False" />
+            <SelectField field="*Unknown" selected="False" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="FinishPos" source="TextInput:" type="Byte" />
+            <Field name="CurrentPos" source="Formula: (Multiple Sources)" type="Int16" />
+            <Field name="Dir" size="1" source="Formula: (Multiple Sources)" type="String" />
+            <Field name="VisitedPos" size="16384" source="Formula: [VisitedPos]+padleft(tostring([NextPos]),3,&quot;0&quot;)+&quot;,&quot;" type="String" />
+            <Field name="Length" source="TextInput:" type="Byte" />
+            <Field name="CountDirChanges" source="Formula: (Multiple Sources)" type="Byte" />
+            <Field name="ID" source="TextInput:" type="Int16" />
+            <Field name="data" size="1" source="TextInput:" type="String" />
+          </RecordInfo>
+          <SortInfo>
+            <Field field="CurrentPos" order="" />
+          </SortInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="14">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.MacroInput.MacroInput">
+        <Position x="54" y="162" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <UseFileInput value="False" />
+          <Name>iterativeIn</Name>
+          <Abbrev>I</Abbrev>
+          <ShowFieldMap value="False" />
+          <Optional value="False" />
+          <TextInput>
+            <Configuration>
+              <NumRows value="1" />
+              <Fields>
+                <Field name="FinishPos" />
+                <Field name="CurrentPos" />
+                <Field name="Dir" />
+                <Field name="VisitedPos" />
+                <Field name="ID" />
+                <Field name="data" />
+                <Field name="Length" />
+                <Field name="CountDirChanges" />
+              </Fields>
+              <Data>
+                <r>
+                  <c>33</c>
+                  <c>257</c>
+                  <c>&gt;</c>
+                  <c>257,</c>
+                  <c>257</c>
+                  <c>.</c>
+                  <c>17</c>
+                  <c>0</c>
+                </r>
+              </Data>
+            </Configuration>
+          </TextInput>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>Input</AnnotationText>
+          <DefaultAnnotationText />
+          <Left value="True" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="FinishPos" source="TextInput:" type="Byte" />
+            <Field name="CurrentPos" source="TextInput:" type="Int16" />
+            <Field name="Dir" size="1" source="TextInput:" type="String" />
+            <Field name="VisitedPos" size="4" source="TextInput:" type="String" />
+            <Field name="ID" source="TextInput:" type="Int16" />
+            <Field name="data" size="1" source="TextInput:" type="String" />
+            <Field name="Length" source="TextInput:" type="Byte" />
+            <Field name="CountDirChanges" source="TextInput:" type="Byte" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxMacroInput" />
+    </Node>
+    <Node ToolID="15">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="150" y="162" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="VisitedPos" selected="True" size="16384" />
+            <SelectField field="*Unknown" selected="True" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="FinishPos" source="TextInput:" type="Byte" />
+            <Field name="CurrentPos" source="TextInput:" type="Int16" />
+            <Field name="Dir" size="1" source="TextInput:" type="String" />
+            <Field name="VisitedPos" size="16384" source="TextInput:" type="String" />
+            <Field name="ID" source="TextInput:" type="Int16" />
+            <Field name="data" size="1" source="TextInput:" type="String" />
+            <Field name="Length" source="TextInput:" type="Byte" />
+            <Field name="CountDirChanges" source="TextInput:" type="Byte" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="16">
+      <GuiSettings Plugin="AlteryxGuiToolkit.Questions.Tab.Tab">
+        <Position x="0" y="0" width="59" height="59" />
+      </GuiSettings>
+      <Properties>
+        <Configuration />
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+    </Node>
+    <Node ToolID="17">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+        <Position x="654" y="150" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Expression>!Contains([VisitedPos],tostring([Right_ID]))</Expression>
+          <Mode>Custom</Mode>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>!Contains([VisitedPos],tostring([Right_ID]))</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="True">
+          <RecordInfo>
+            <Field name="FinishPos" source="TextInput:" type="Byte" />
+            <Field name="CurrentPos" source="TextInput:" type="Int16" />
+            <Field name="Dir" size="1" source="Formula: (Multiple Sources)" type="String" />
+            <Field name="VisitedPos" size="16384" source="TextInput:" type="String" />
+            <Field name="ID" source="TextInput:" type="Int16" />
+            <Field name="data" size="1" source="TextInput:" type="String" />
+            <Field name="Length" source="TextInput:" type="Byte" />
+            <Field name="CountDirChanges" source="Formula: (Multiple Sources)" type="Byte" />
+            <Field name="NextPos" source="Formula: (Multiple Sources)" type="Int16" />
+            <Field name="Right_ID" source="TextInput:" type="Int16" />
+            <Field name="Right_data" size="1" source="TextInput:" type="String" />
+          </RecordInfo>
+          <SortInfo>
+            <Field field="NextPos" order="" />
+          </SortInfo>
+        </MetaInfo>
+        <MetaInfo connection="False">
+          <RecordInfo>
+            <Field name="FinishPos" source="TextInput:" type="Byte" />
+            <Field name="CurrentPos" source="TextInput:" type="Int16" />
+            <Field name="Dir" size="1" source="Formula: (Multiple Sources)" type="String" />
+            <Field name="VisitedPos" size="16384" source="TextInput:" type="String" />
+            <Field name="ID" source="TextInput:" type="Int16" />
+            <Field name="data" size="1" source="TextInput:" type="String" />
+            <Field name="Length" source="TextInput:" type="Byte" />
+            <Field name="CountDirChanges" source="Formula: (Multiple Sources)" type="Byte" />
+            <Field name="NextPos" source="Formula: (Multiple Sources)" type="Int16" />
+            <Field name="Right_ID" source="TextInput:" type="Int16" />
+            <Field name="Right_data" size="1" source="TextInput:" type="String" />
+          </RecordInfo>
+          <SortInfo>
+            <Field field="NextPos" order="" />
+          </SortInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+    </Node>
+    <Node ToolID="18">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+        <Position x="942" y="150" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Expression>[CurrentPos] != [FinishPos]</Expression>
+          <Mode>Custom</Mode>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>[CurrentPos] != [FinishPos]</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="True">
+          <RecordInfo>
+            <Field name="FinishPos" source="TextInput:" type="Byte" />
+            <Field name="CurrentPos" source="Formula: (Multiple Sources)" type="Int16" />
+            <Field name="Dir" size="1" source="Formula: (Multiple Sources)" type="String" />
+            <Field name="VisitedPos" size="16384" source="Formula: [VisitedPos]+padleft(tostring([NextPos]),3,&quot;0&quot;)+&quot;,&quot;" type="String" />
+            <Field name="Length" source="TextInput:" type="Byte" />
+            <Field name="CountDirChanges" source="Formula: (Multiple Sources)" type="Byte" />
+            <Field name="ID" source="TextInput:" type="Int16" />
+            <Field name="data" size="1" source="TextInput:" type="String" />
+          </RecordInfo>
+          <SortInfo>
+            <Field field="CurrentPos" order="" />
+          </SortInfo>
+        </MetaInfo>
+        <MetaInfo connection="False">
+          <RecordInfo>
+            <Field name="FinishPos" source="TextInput:" type="Byte" />
+            <Field name="CurrentPos" source="Formula: (Multiple Sources)" type="Int16" />
+            <Field name="Dir" size="1" source="Formula: (Multiple Sources)" type="String" />
+            <Field name="VisitedPos" size="16384" source="Formula: [VisitedPos]+padleft(tostring([NextPos]),3,&quot;0&quot;)+&quot;,&quot;" type="String" />
+            <Field name="Length" source="TextInput:" type="Byte" />
+            <Field name="CountDirChanges" source="Formula: (Multiple Sources)" type="Byte" />
+            <Field name="ID" source="TextInput:" type="Int16" />
+            <Field name="data" size="1" source="TextInput:" type="String" />
+          </RecordInfo>
+          <SortInfo>
+            <Field field="CurrentPos" order="" />
+          </SortInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+    </Node>
+    <Node ToolID="19">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.MacroOutput.MacroOutput">
+        <Position x="1050" y="138" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Name>IterativeOut</Name>
+          <Abbrev>I</Abbrev>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>Output</AnnotationText>
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxMacroOutput" />
+    </Node>
+    <Node ToolID="21">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.MacroOutput.MacroOutput">
+        <Position x="1050" y="210" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Name>Output21</Name>
+          <Abbrev>O</Abbrev>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>Output</AnnotationText>
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxMacroOutput" />
+    </Node>
+  </Nodes>
+  <Connections>
+    <Connection>
+      <Origin ToolID="2" Connection="Output" />
+      <Destination ToolID="12" Connection="Input" />
+    </Connection>
+    <Connection name="#1">
+      <Origin ToolID="3" Connection="Output" />
+      <Destination ToolID="8" Connection="Input" />
+    </Connection>
+    <Connection name="#2">
+      <Origin ToolID="4" Connection="Output" />
+      <Destination ToolID="8" Connection="Input" />
+    </Connection>
+    <Connection name="#3">
+      <Origin ToolID="5" Connection="Output" />
+      <Destination ToolID="8" Connection="Input" />
+    </Connection>
+    <Connection name="#4">
+      <Origin ToolID="7" Connection="Output" />
+      <Destination ToolID="8" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="8" Connection="Output" />
+      <Destination ToolID="9" Connection="Left" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="12" Connection="Output" />
+      <Destination ToolID="9" Connection="Right" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="9" Connection="Join" />
+      <Destination ToolID="10" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="10" Connection="True" />
+      <Destination ToolID="17" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="11" Connection="Output" />
+      <Destination ToolID="13" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="13" Connection="Output" />
+      <Destination ToolID="18" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="14" Connection="Output" />
+      <Destination ToolID="15" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="15" Connection="Output" />
+      <Destination ToolID="3" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="15" Connection="Output" />
+      <Destination ToolID="4" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="15" Connection="Output" />
+      <Destination ToolID="5" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="15" Connection="Output" />
+      <Destination ToolID="7" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="17" Connection="True" />
+      <Destination ToolID="11" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="18" Connection="True" />
+      <Destination ToolID="19" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="18" Connection="False" />
+      <Destination ToolID="21" Connection="Input" />
+    </Connection>
+  </Connections>
+  <Properties>
+    <Memory default="True" />
+    <GlobalRecordLimit value="0" />
+    <TempFiles default="True" />
+    <Annotation on="True" includeToolName="False" />
+    <ConvErrorLimit value="10" />
+    <ConvErrorLimit_Stop value="False" />
+    <CancelOnError value="False" />
+    <DisableBrowse value="False" />
+    <EnablePerformanceProfiling value="False" />
+    <PredictiveToolsCodePage value="1252" />
+    <DisableAllOutput value="False" />
+    <ShowAllMacroMessages value="False" />
+    <ShowConnectionStatusIsOn value="True" />
+    <ShowConnectionStatusOnlyWhenRunning value="True" />
+    <ZoomLevel value="0" />
+    <LayoutType>Horizontal</LayoutType>
+    <Constants>
+      <Constant>
+        <Namespace>Question</Namespace>
+        <Name>Macro Output (21)</Name>
+        <Value />
+        <IsNumeric value="False" />
+      </Constant>
+    </Constants>
+    <MetaInfo>
+      <NameIsFileName value="True" />
+      <Name>Day16Batch</Name>
+      <Description />
+      <RootToolName />
+      <ToolVersion />
+      <ToolInDb value="False" />
+      <CategoryName />
+      <SearchTags />
+      <Author />
+      <Company />
+      <Copyright />
+      <DescriptionLink actual="" displayed="" />
+      <Example>
+        <Description />
+        <File />
+      </Example>
+      <WorkflowId value="1a3bd797-a8a0-4de4-846d-7c5f73ea03e2" />
+      <Telemetry>
+        <PreviousWorkflowId value="3107e5df-ed5b-4192-a72a-e94c85b0fc70" />
+        <OriginWorkflowId value="f8278ec8-6e96-4f8a-a245-10c4205b275c" />
+      </Telemetry>
+      <PlatformWorkflowId value="" />
+    </MetaInfo>
+    <Events>
+      <Enabled value="False" />
+    </Events>
+    <RuntimeProperties>
+      <Actions />
+      <Questions>
+        <Question>
+          <Type>Tab</Type>
+          <Description>Questions</Description>
+          <Name>Tab (16)</Name>
+          <ToolId value="16" />
+          <Questions>
+            <Question>
+              <Type>MacroInput</Type>
+              <Description />
+              <Name>Macro Input (14)</Name>
+              <ToolId value="14" />
+            </Question>
+            <Question>
+              <Type>MacroOutput</Type>
+              <Description>Macro Output (19)</Description>
+              <Name>Macro Output (19)</Name>
+              <ToolId value="19" />
+            </Question>
+            <Question>
+              <Type>MacroInput</Type>
+              <Description />
+              <Name>Macro Input (2)</Name>
+              <ToolId value="2" />
+            </Question>
+            <Question>
+              <Type>MacroOutput</Type>
+              <Description>Macro Output (21)</Description>
+              <Name>Macro Output (21)</Name>
+              <ToolId value="21" />
+            </Question>
+          </Questions>
+        </Question>
+      </Questions>
+      <ModuleType>Macro</ModuleType>
+      <MacroCustomHelp value="False" />
+      <MacroDynamicOutputFields value="False" />
+      <MacroImageStd value="39" />
+      <MacroInputs />
+      <MacroOutputs />
+      <IterativeMacro>
+        <Input>iterativeIn</Input>
+        <Output>IterativeOut</Output>
+        <IterationLimit value="600" />
+        <LimitBehavior>Error</LimitBehavior>
+        <OutputMode>AllSame</OutputMode>
+      </IterativeMacro>
+      <Wiz_CustomHelp value="False" />
+      <Wiz_CustomGraphic value="False" />
+      <Wiz_ShowOutput value="True" />
+      <Wiz_OpenOutputTools>
+        <Tool ToolId="2" Selected="True" />
+        <Tool ToolId="14" Selected="True" />
+        <Tool ToolId="19" Selected="True" />
+        <Tool ToolId="21" Selected="True" />
+      </Wiz_OpenOutputTools>
+      <Wiz_OutputMessage />
+      <Wiz_NoOutputFilesMessage />
+      <Wiz_ChainRunWizard />
+    </RuntimeProperties>
+  </Properties>
+</AlteryxDocument>

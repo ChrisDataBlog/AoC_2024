@@ -1,0 +1,650 @@
+<?xml version="1.0"?>
+<AlteryxDocument yxmdVer="2023.2">
+  <Nodes>
+    <Node ToolID="4">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.TextInput.TextInput">
+        <Position x="798" y="210" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <NumRows value="2" />
+          <Fields>
+            <Field name="variable" />
+            <Field name="coefficient" />
+            <Field name="lb" />
+            <Field name="ub" />
+            <Field name="type" />
+          </Fields>
+          <Data>
+            <r>
+              <c>A</c>
+              <c>3</c>
+              <c>0</c>
+              <c>inf</c>
+              <c>I</c>
+            </r>
+            <r>
+              <c>B</c>
+              <c>1</c>
+              <c>0</c>
+              <c>inf</c>
+              <c>I</c>
+            </r>
+          </Data>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>Objective and variable types</AnnotationText>
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="variable" size="1" source="TextInput:" type="String" />
+            <Field name="coefficient" source="TextInput:" type="Byte" />
+            <Field name="lb" source="TextInput:" type="Byte" />
+            <Field name="ub" size="3" source="TextInput:" type="String" />
+            <Field name="type" size="1" source="TextInput:" type="String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxTextInput" />
+    </Node>
+    <Node ToolID="8">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.MacroInput.MacroInput">
+        <Position x="162" y="378" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <UseFileInput value="False" />
+          <Name>Input8</Name>
+          <Abbrev />
+          <ShowFieldMap value="False" />
+          <Optional value="False" />
+          <TextInput>
+            <Configuration>
+              <NumRows value="1" />
+              <Fields>
+                <Field name="record" />
+                <Field name="Ax" />
+                <Field name="Bx" />
+                <Field name="Tx" />
+                <Field name="Ay" />
+                <Field name="By" />
+                <Field name="Ty" />
+              </Fields>
+              <Data>
+                <r>
+                  <c>1</c>
+                  <c>26</c>
+                  <c>67</c>
+                  <c>10000000012748</c>
+                  <c>66</c>
+                  <c>21</c>
+                  <c>10000000012176</c>
+                </r>
+              </Data>
+            </Configuration>
+          </TextInput>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>Input</AnnotationText>
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="record" source="TextInput:" type="Byte" />
+            <Field name="Ax" source="TextInput:" type="Byte" />
+            <Field name="Bx" source="TextInput:" type="Byte" />
+            <Field name="Tx" source="TextInput:" type="Int64" />
+            <Field name="Ay" source="TextInput:" type="Byte" />
+            <Field name="By" source="TextInput:" type="Byte" />
+            <Field name="Ty" source="TextInput:" type="Int64" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxMacroInput" />
+    </Node>
+    <Node ToolID="10">
+      <GuiSettings Plugin="AlteryxGuiToolkit.Questions.Tab.Tab">
+        <Position x="0" y="0" width="59" height="59" />
+      </GuiSettings>
+      <Properties>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+    </Node>
+    <Node ToolID="11">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+        <Position x="282" y="378" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Expression>tonumber([#1]) = [record]</Expression>
+          <Mode>Custom</Mode>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>tonumber([#1]) = [record]</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="True">
+          <RecordInfo>
+            <Field name="record" source="TextInput:" type="Byte" />
+            <Field name="Ax" source="TextInput:" type="Byte" />
+            <Field name="Bx" source="TextInput:" type="Byte" />
+            <Field name="Tx" source="TextInput:" type="Int64" />
+            <Field name="Ay" source="TextInput:" type="Byte" />
+            <Field name="By" source="TextInput:" type="Byte" />
+            <Field name="Ty" source="TextInput:" type="Int64" />
+          </RecordInfo>
+        </MetaInfo>
+        <MetaInfo connection="False">
+          <RecordInfo>
+            <Field name="record" source="TextInput:" type="Byte" />
+            <Field name="Ax" source="TextInput:" type="Byte" />
+            <Field name="Bx" source="TextInput:" type="Byte" />
+            <Field name="Tx" source="TextInput:" type="Int64" />
+            <Field name="Ay" source="TextInput:" type="Byte" />
+            <Field name="By" source="TextInput:" type="Byte" />
+            <Field name="Ty" source="TextInput:" type="Int64" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+    </Node>
+    <Node ToolID="12">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Transpose.Transpose">
+        <Position x="390" y="366" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <ErrorWarn>Warn</ErrorWarn>
+          <KeyFields>
+            <Field field="record" />
+          </KeyFields>
+          <DataFields>
+            <Field field="record" selected="False" />
+            <Field field="Ax" selected="True" />
+            <Field field="Bx" selected="True" />
+            <Field field="Tx" selected="True" />
+            <Field field="Ay" selected="True" />
+            <Field field="By" selected="True" />
+            <Field field="Ty" selected="True" />
+            <Field field="*Unknown" selected="True" />
+          </DataFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="record" source="TextInput:" type="Byte" />
+            <Field name="Name" size="2" source="Transpose:" type="String" />
+            <Field name="Value" source="TextInput:" type="Int64" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxTranspose" />
+    </Node>
+    <Node ToolID="13">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="498" y="366" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="left([Name],1)" field="variable" size="1073741823" type="V_WString" />
+            <FormulaField expression="right([Name],1)" field="xy" size="1073741823" type="V_WString" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText><![CDATA[variable = left([Name],1)
+xy = right([Name],1)
+]]></DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="record" source="TextInput:" type="Byte" />
+            <Field name="Name" size="2" source="Transpose:" type="String" />
+            <Field name="Value" source="TextInput:" type="Int64" />
+            <Field name="variable" size="1073741823" source="Formula: left([Name],1)" type="V_WString" />
+            <Field name="xy" size="1073741823" source="Formula: right([Name],1)" type="V_WString" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="15">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.CrossTab.CrossTab">
+        <Position x="606" y="366" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <GroupFields>
+            <Field field="record" />
+            <Field field="xy" />
+          </GroupFields>
+          <HeaderField field="variable" />
+          <DataField field="Value" />
+          <Methods>
+            <Method method="Sum" />
+          </Methods>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="record" source="CrossTab:Group:Sum:" type="Byte" />
+            <Field name="xy" size="1073741823" source="CrossTab:Group:Sum:" type="V_WString" />
+            <Field name="A" source="CrossTab:Header:variable:A:Sum:" type="Int64" />
+            <Field name="B" source="CrossTab:Header:variable:B:Sum:" type="Int64" />
+            <Field name="T" source="CrossTab:Header:variable:T:Sum:" type="Int64" />
+          </RecordInfo>
+          <SortInfo>
+            <Field field="record" order="Asc" />
+            <Field field="xy" order="Asc" />
+          </SortInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxCrossTab" />
+    </Node>
+    <Node ToolID="17">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="714" y="366" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="&quot;==&quot;" field="dir" size="1073741823" type="V_WString" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText><![CDATA[dir = "=="
+]]></DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="record" source="CrossTab:Group:Sum:" type="Byte" />
+            <Field name="xy" size="1073741823" source="CrossTab:Group:Sum:" type="V_WString" />
+            <Field name="A" source="CrossTab:Header:variable:A:Sum:" type="Int64" />
+            <Field name="B" source="CrossTab:Header:variable:B:Sum:" type="Int64" />
+            <Field name="T" source="CrossTab:Header:variable:T:Sum:" type="Int64" />
+            <Field name="dir" size="1073741823" source="Formula: &quot;==&quot;" type="V_WString" />
+          </RecordInfo>
+          <SortInfo>
+            <Field field="record" order="Asc" />
+            <Field field="xy" order="Asc" />
+          </SortInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="18">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="798" y="366" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="True" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="record" selected="False" />
+            <SelectField field="xy" selected="True" rename="constraint" />
+            <SelectField field="A" selected="True" />
+            <SelectField field="B" selected="True" />
+            <SelectField field="dir" selected="True" />
+            <SelectField field="T" selected="True" rename="rhs" />
+            <SelectField field="*Unknown" selected="False" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>Constraints</AnnotationText>
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="constraint" size="1073741823" source="CrossTab:Group:Sum:" type="V_WString" />
+            <Field name="A" source="CrossTab:Header:variable:A:Sum:" type="Int64" />
+            <Field name="B" source="CrossTab:Header:variable:B:Sum:" type="Int64" />
+            <Field name="dir" size="1073741823" source="Formula: &quot;==&quot;" type="V_WString" />
+            <Field name="rhs" source="CrossTab:Header:variable:T:Sum:" type="Int64" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="19">
+      <GuiSettings Plugin="Optimization">
+        <Position x="930" y="330" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Value name="activePage">landing</Value>
+          <Value name="fieldNames">
+          </Value>
+          <Value name="objective">
+          </Value>
+          <Value name="constraints">[]</Value>
+          <Value name="fieldList">[]</Value>
+          <Value name="selectedTab">0</Value>
+          <Value name="payload">
+          </Value>
+          <Value name="inputMode">matrix</Value>
+          <Value name="problemType">LP</Value>
+          <Value name="solver">glpk</Value>
+          <Value name="maximize">False</Value>
+          <Value name="fileType">CPLEX_LP</Value>
+          <Value name="filePath" isWorkflowDependency="false">
+          </Value>
+          <Value name="constraintMode">conInRow</Value>
+          <Value name="displayFieldMapO">False</Value>
+          <Value name="nameVar" />
+          <Value name="nameCoef" />
+          <Value name="nameLower" />
+          <Value name="nameUpper" />
+          <Value name="nameType" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>Matrix Input Mode</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Interactive">
+          <RecordInfo>
+            <Field name="html" size="1073741823" source="R-DATA:" type="V_WString" />
+            <Field name="Text" size="1073741823" source="Report:Text:" type="V_WString" />
+          </RecordInfo>
+        </MetaInfo>
+        <MetaInfo connection="Simple">
+          <RecordInfo>
+            <Field name="name" size="1073741823" source="R-DATA:" type="V_WString" />
+            <Field name="value" size="1073741823" source="R-DATA:" type="V_WString" />
+          </RecordInfo>
+          <ForceUpdate />
+          <ForceUpdate />
+        </MetaInfo>
+        <MetaInfo connection="Data">
+          <RecordInfo>
+            <Field name="name" size="1073741823" source="R-DATA:" type="V_WString" />
+            <Field name="value" size="1073741823" source="R-DATA:" type="V_WString" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings Macro="Optimization/Supporting_Macros/Optimization.yxmc" EngineDll="Macro" EngineDllEntryPoint="Optimization/Supporting_Macros/Optimization.yxmc" />
+    </Node>
+    <Node ToolID="20">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+        <Position x="1026" y="318" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Expression>[name] = "Objective Value"</Expression>
+          <Mode>Custom</Mode>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>[name] = "Objective Value"</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="True">
+          <RecordInfo>
+            <Field name="name" size="1073741823" source="R-DATA:" type="V_WString" />
+            <Field name="value" size="1073741823" source="R-DATA:" type="V_WString" />
+          </RecordInfo>
+        </MetaInfo>
+        <MetaInfo connection="False">
+          <RecordInfo>
+            <Field name="name" size="1073741823" source="R-DATA:" type="V_WString" />
+            <Field name="value" size="1073741823" source="R-DATA:" type="V_WString" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+    </Node>
+    <Node ToolID="21">
+      <GuiSettings Plugin="AlteryxGuiToolkit.Questions.ControlParam.ControlParam">
+        <Position x="270" y="258" width="59" height="59" />
+      </GuiSettings>
+      <Properties>
+        <Configuration />
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>Control Parameter (21)</AnnotationText>
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+    </Node>
+    <Node ToolID="22">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.MacroOutput.MacroOutput">
+        <Position x="1146" y="306" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Name>Output22</Name>
+          <Abbrev />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>Output</AnnotationText>
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxMacroOutput" />
+    </Node>
+    <Node ToolID="23">
+      <GuiSettings Plugin="AlteryxGuiToolkit.TextBox.TextBox">
+        <Position x="906" y="198" width="384" height="76" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Text />
+          <Font name="Arial" size="8.25" style="0" />
+          <TextColor name="Black" />
+          <FillColor name="White" />
+          <Shape shape="3" />
+          <Justification Justification="4" />
+          <BG_Image>iVBORw0KGgoAAAANSUhEUgAAAZwAAABMCAYAAABZCAGiAAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAOvgAADr4B6kKxwAAACp1JREFUeF7tnc+KFFcYxfMyszMP4HuIC90I8wB5ABkGN6KQB3Az0EpAshRcuBAURDKr7AcGEzG7bNxIAhEq9d36d+vrc7tv11Tfuver0/DDqT/dXef0uXWqqqX6h+svX6v/vldbfP36lRBCCJkNFg4hhJAksHAIIYQkwRXOt3+/E0IIIUfFFQ4ffPDBBx98HPvhCmez2RBCCCFHhZfUCCGEJIGX1Pjggw8++Ejy4CU1QgghSXCFQwghhNwEdAlN0xfOt3/qGaSHvkyH3qWldL+t5cWanhicXlAwGhZOAPoyHXqXltL9tpYXa3picHpBwWhYOAHoy3ToXVpK99taXqzpicHpBQWjYeEEoC/ToXdpKd1va3mxpicGpxcUjIaFE4C+TIfepaV0v63lxZqeGJxeUDAaFk4A+jIdepeW0v22lhdremJwekHBaAKF87F6eOt2dfJjy72X1dVoeQKuX1Z3lnjflqOE5stldfbTz9Wz38GyDrfO6+ry0GUZcRTvPP5487x6UPv4oPViNL3P45jPIMjf1aunU597PKDfflYyz81BeSlgDGA9eWZnLpxeUDCaHYXzuHrbTr89v13d2XxW6xwZi4UTw64BVcBgE47rnR64KQcyC+cYHJQXFk6WOL2gYDRRhfPt3ePq5PzjsFymu7OfffP9ef5rtoVyUZdZdwZ1tTnt1324ya1wmsCcvfl7NN0E6Kp65o6wG/p12sHx7IV/9N0Nlt3PedUftXshVYNtOLKveXHVrJMBOFM1v78etvfpZfWHnvfT8+rVl2H9bX2N5/28p7W3o+n6NfUOSb9njIftOs3nJsj66r1z99vX2f4NM5UBcPvlc+syUnNZfxZujGSuRdjWo7Nz2Uz3GfL2LXv05TzmUcFoos9wHr5rl6kzj36ZzL91Wl1ct+t163qv4wqlKyK3TL2ues9FLuW1IF/ch90NAn9A+2wN9HBh7HpOV0BNwMY7jv7vfkD65bc8MFOtrtE2unlDychOZeQv1Ke1qmntEXzPPR6q5/U7u8x87gj7HZGpDIDbv7Nw8tUiQD06O74+p6kdB7v0yTI4JpbH6QUFo4n6DqcvhRr/LKRDLrfJfH3ZbXueV2SquLbWlTOjzArHD4YLgneE4XaWdVAa/IHuDQY1Hf8cP4zNsiaI/vOHkC4N8s5tr7cDgfM8rWF9eqCpae2Res8oD7115DluPfdZl1w4g55meij6pYHbv+cMJ1ctAtSzlR25wtFut2jt9iU79IXHRLvugji9oGA0+89w9hXDjvnmCqcNzdmbq1F4Rjs2PzAwPM30Yc9pg6mfn9EptQ/ybqQ3NM/TGtY3c+Gg9/DWkelhPRbOMYDbb75wBk3yL8rvML1vTCyP0wsKRhN1SW1UBurSVw+ar+bJ64wuqfmFIgXjrZvjJTWHGwjPR6Hwg+D+3jnQm+ndzxkC6M6CUDHJdvivnRHQO7e9aseg5o20BvXFFw58zxgP/XVqhs+q5MIJZCoD9m5/+33nUDj5ahGgHpQdyZ/al+zUFxwTy+P0goLRxP2ngX8+Vxf3hktrrji6S2q6ULr56D8N+AWiC6fGlUy77sPzHM9whPbLfv9Iow2JO8V98XoI0GjQqOk9zxm+sPZ2mOr1mqLq1vPeZ2FC3o22tx1EuzTgZQcUjn4Nec8YD9E6o4ODel3/818Y6Levof0bZioDQnlxO9v2c5Ft989wctUihPRsZye0Lwnrg3nNAKcXFIwmUDiEvkyH3qWldL+t5SVajysXddbjHygUhNMLCkbDwglAX6ZD79JSut/W8hKjpzt72/rSn4WzTujLdOhdWkr321perOmJwekFBaNh4QSgL9Ohd2kp3W9rebGmJwanFxSMhoUTgL5Mh96lpXS/reXFmp4YnF5QMBoWTgD6Mh16l5bS/baWF2t6YnB6QcFo+sIhhBBCpoIKRsPCIYQQcmNQwWh4SS1A58t/3ytyIPQuLaX7bS0v1vTEIHpRwWhYOAHWGJq5oHdpKd1va3mxpicG0YsKRsPCCbDG0MwFvUtL6X5by4s1PTGIXlQwGhZOgDWGZi7oXVpK99taXqzpiUH0ooLRsHACrDE0c0Hv0lK639byYk1PDKIXFYxm3YWjfhLBZ2do/vy1unvrtNr8CZaRgHe/VWfej/rd/eUvtZxMJZjVD096v08e/ba9PBPCeXlSvR/NA3QaM9J3Iz2FInpRwWhWWjjNzy2cnD9WP8MwgEPT8OmX0+ru/dOsB/GS7PLO4Qrb7uBLDfbb38H9VW3u367OPvjL82FvXoLkqWv/52EP0YsKRrPyS2r6d38GcGgECbkEx3aAbkLYuxYpnPu/Vp/QMnIw0G858vcOiNxBUqZnlTgv3vhq8/K+1uDOZtr57x+1Z281OWnbq8cgohcVjIaFc2jhSPjbgSyBz/WocUlC3slOz+0gWDazgvzeKhhVQDmB86IK59ZQKjLumr95hpMLohcVjIaFc2DhyEDuA57xIF6SkHc9vKQ2K8hvc4XjH6T0Wlg4uSB6UcFoWDgHFY6EZjiNd3DHuQX2zkd2FPxPF3MB/TZ4SY2Fky+iFxWMhoVzSOGAo8ScB/JSQO98eIYzK9Dvkcd5FzzOCwunJEQvKhgNC+eAwoHf2ejBQKB3bifRnxXy7GZOoN+C53nOB0V4+1k4JSF6UcFoVl44YXBoSAz0Li2l+20tL9b0xCB6UcFoWDgB1hiauaB3aSndb2t5saYnBtGLCkbDwgmwxtDMBb1LS+l+W8uLNT0xiF5UMJq+cAghhJCpoILRsHAIIYTcGFQwGl5SC9D5gk4fyW7oXVpK99taXqzpiUH0ooLRsHACrDE0c0Hv0lK639byYk1PDKIXFYyGhRNgjaGZC3qXltL9tpYXa3piEL2oYDQsnABrDM1c0Lu0lO63tbxY0xOD6EUFo2HhBFhjaOaC3qWldL+t5cWanhhELyoYzWoL5+15e5uVmjubz1vLcWjk9hTD83ibfQz2rkVuS2L4Fh9LEPTbv52QugdgTuDtj7wVTKcxI3030lMoohcVjGadhXP9srp4103j+6nFhGb4XQ5/HYK9a+57dfLoiemBtwT7s5rnPcc68PbHwHup5YLoRQWj4SU193PTp9XF9Xj+/tBI2HkTSgT2rsP2wFsC6Hd/g8tm2sLPE/AXP/NF9KKC0bBw3j2uTu69rK7U/HBohpDnfJliSbB3HSycuUF+m/sBNv7iZ9aIXlQwmnUXTqBshJjQyKBm6WyDvetg4cwN8ttc4fDnCbJG9KKC0ay2cK42dVmcf4TLhKjQ8LdwINi7DhbO3EC/DV5SY+Hki+hFBaNZZ+HImc2OshFiQsMzHAz2roOFMzfQb3cZqvM57+8bcV5YOCUhelHBaFZZOO7spvsepkX/1+hwaLzn8ewGgr3rYOHMTdBv2TG3Wc317EbA28/CKQnRiwpGw/80EACHhsRA79JSut/W8mJNTwyiFxWMhoUTYI2hmQt6l5bS/baWF2t6YhC9qGA0LJwAawzNXNC7tJTut7W8WNMTg+hFBaPpC4cQQgiZCioYjSsctIAQQgiZExYOIYSQJLBwCCGEJIGFQwghJAksHEIIIUlg4RBCCEkCC4cQQkgSWDiEEEKSwMIhhBCSgO/V/3aUkS5ooGFVAAAAAElFTkSuQmCC</BG_Image>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+    </Node>
+    <Node ToolID="24">
+      <GuiSettings Plugin="AlteryxGuiToolkit.TextBox.TextBox">
+        <Position x="882" y="438" width="432" height="72" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Text />
+          <Font name="Arial" size="8.25" style="0" />
+          <TextColor name="Black" />
+          <FillColor name="White" />
+          <Shape shape="3" />
+          <Justification Justification="4" />
+          <BG_Image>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</BG_Image>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+    </Node>
+  </Nodes>
+  <Connections>
+    <Connection>
+      <Origin ToolID="4" Connection="Output" />
+      <Destination ToolID="19" Connection="InputO" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="18" Connection="Output" />
+      <Destination ToolID="19" Connection="InputA" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="8" Connection="Output" />
+      <Destination ToolID="11" Connection="Input" />
+    </Connection>
+    <Connection name="#1">
+      <Origin ToolID="21" Connection="Question" />
+      <Destination ToolID="11" Connection="Question" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="11" Connection="True" />
+      <Destination ToolID="12" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="12" Connection="Output" />
+      <Destination ToolID="13" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="13" Connection="Output" />
+      <Destination ToolID="15" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="15" Connection="Output" />
+      <Destination ToolID="17" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="17" Connection="Output" />
+      <Destination ToolID="18" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="19" Connection="Simple" />
+      <Destination ToolID="20" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="20" Connection="True" />
+      <Destination ToolID="22" Connection="Input" />
+    </Connection>
+  </Connections>
+  <Properties>
+    <Memory default="True" />
+    <GlobalRecordLimit value="0" />
+    <TempFiles default="True" />
+    <Annotation on="True" includeToolName="False" />
+    <ConvErrorLimit value="10" />
+    <ConvErrorLimit_Stop value="False" />
+    <CancelOnError value="False" />
+    <DisableBrowse value="False" />
+    <EnablePerformanceProfiling value="False" />
+    <PredictiveToolsCodePage value="1252" />
+    <DisableAllOutput value="False" />
+    <ShowAllMacroMessages value="False" />
+    <ShowConnectionStatusIsOn value="True" />
+    <ShowConnectionStatusOnlyWhenRunning value="True" />
+    <ZoomLevel value="0" />
+    <LayoutType>Horizontal</LayoutType>
+    <Constants>
+      <Constant>
+        <Namespace>Question</Namespace>
+        <Name>ControlParam.Control Parameter (21)</Name>
+        <Value>1</Value>
+        <IsNumeric value="False" />
+      </Constant>
+    </Constants>
+    <MetaInfo>
+      <NameIsFileName value="True" />
+      <Name>Day13Batch</Name>
+      <Description />
+      <RootToolName />
+      <ToolVersion />
+      <ToolInDb value="False" />
+      <CategoryName />
+      <SearchTags />
+      <Author />
+      <Company />
+      <Copyright />
+      <DescriptionLink actual="" displayed="" />
+      <Example>
+        <Description />
+        <File />
+      </Example>
+      <WorkflowId value="be506b14-d769-4d2c-b299-686553217784" />
+      <Telemetry>
+        <PreviousWorkflowId value="2dc621b4-8ba2-44c7-8635-0949874613b3" />
+        <OriginWorkflowId value="2dc621b4-8ba2-44c7-8635-0949874613b3" />
+      </Telemetry>
+      <PlatformWorkflowId value="" />
+    </MetaInfo>
+    <Events>
+      <Enabled value="False" />
+    </Events>
+    <RuntimeProperties>
+      <Actions />
+      <Questions>
+        <Question>
+          <Type>Tab</Type>
+          <Description>Questions</Description>
+          <Name>Tab (10)</Name>
+          <ToolId value="10" />
+          <Questions>
+            <Question>
+              <Type>MacroInput</Type>
+              <Description />
+              <Name>Macro Input (8)</Name>
+              <ToolId value="8" />
+            </Question>
+            <Question>
+              <Type>ControlParam</Type>
+              <Description>Control Parameter (21)</Description>
+              <Name>Control Parameter (21)</Name>
+              <ToolId value="21" />
+            </Question>
+            <Question>
+              <Type>MacroOutput</Type>
+              <Description>Macro Output (22)</Description>
+              <Name>Macro Output (22)</Name>
+              <ToolId value="22" />
+            </Question>
+          </Questions>
+        </Question>
+      </Questions>
+      <ModuleType>Macro</ModuleType>
+      <MacroCustomHelp value="False" />
+      <MacroDynamicOutputFields value="False" />
+      <MacroImageStd value="39" />
+      <MacroInputs />
+      <MacroOutputs />
+      <BatchMacro>
+        <OutputMode>AutoByName</OutputMode>
+        <ControlParams>
+          <ControlParam>
+            <Name>Control Parameter (21)</Name>
+            <Description>Control Parameter (21)</Description>
+          </ControlParam>
+        </ControlParams>
+      </BatchMacro>
+      <Wiz_CustomHelp value="False" />
+      <Wiz_CustomGraphic value="False" />
+      <Wiz_ShowOutput value="True" />
+      <Wiz_OpenOutputTools>
+        <Tool ToolId="22" Selected="True" />
+      </Wiz_OpenOutputTools>
+      <Wiz_OutputMessage />
+      <Wiz_NoOutputFilesMessage />
+      <Wiz_ChainRunWizard />
+    </RuntimeProperties>
+  </Properties>
+</AlteryxDocument>
